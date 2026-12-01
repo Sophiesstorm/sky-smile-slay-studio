@@ -1,0 +1,3008 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Smile Slay Studio — Mindset, English, General &amp; Cabin Crew Coaching</title>
+
+  <!-- Fonts: Prompt, Noto Sans Lao, Plus Jakarta Sans & Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Lao:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pearl: '#FDFBFD',
+            'pearl-soft': '#F8F4F8',
+            rosegold: {
+              light: '#F7E3E0',
+              DEFAULT: '#C98A7E',
+              dark: '#9F5E52',
+              accent: '#E8BFB6'
+            },
+            skysoft: {
+              light: '#EBF5FC',
+              DEFAULT: '#C2E2F8',
+              deep: '#5C9EC9'
+            },
+            charcoal: '#252229',
+            taupe: '#645D6B'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Prompt"', '"Noto Sans Lao"', 'sans-serif']
+          },
+          boxShadow: {
+            luxe: '0 20px 45px -15px rgba(159, 94, 82, 0.16)',
+            glass: '0 8px 28px 0 rgba(92, 158, 201, 0.10)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Prompt', 'Noto Sans Lao', sans-serif;
+      background-color: #FDFBFD;
+      color: #252229;
+    }
+    html[lang="th"] body {
+      font-family: 'Prompt', 'Plus Jakarta Sans', 'Noto Sans Lao', sans-serif;
+    }
+    html[lang="lo"] body {
+      font-family: 'Noto Sans Lao', 'Prompt', 'Plus Jakarta Sans', sans-serif;
+    }
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', 'Prompt', 'Noto Sans Lao', sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', 'Prompt', 'Noto Sans Lao', Georgia, serif;
+    }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-gentle-float {
+      animation: gentleFloat 5.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-pearl text-charcoal antialiased selection:bg-rosegold-light selection:text-rosegold-dark overflow-x-hidden">
+
+  <!-- =========================================================
+       1. TOP NAVIGATION BAR & MOBILE DRAWER (ไทย | ລາວ | EN)
+       ========================================================= -->
+  <header id="top-nav" class="fixed top-0 inset-x-0 z-40 bg-pearl/85 backdrop-blur-md border-b border-rosegold-light/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-2">
+
+        <!-- Brand Mark (Inline SVG) -->
+        <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-rosegold-dark via-rosegold to-skysoft-deep flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-editorial text-xl sm:text-2xl font-bold tracking-wide text-charcoal leading-none">
+              SKY SMILE SLAY
+            </span>
+            <span data-i18n="brandSubtitle" class="text-[10px] sm:text-[11px] font-medium tracking-wide text-rosegold-dark mt-0.5">
+              Mindset • English • General &amp; Cabin Crew Coaching
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-4">
+          <a href="#mindset-section" data-i18n="navMindset" class="text-sm font-medium text-charcoal hover:text-rosegold-dark transition-colors">มายเซ็ต</a>
+          <a href="#english-section" data-i18n="navEnglish" class="text-sm font-medium text-charcoal hover:text-rosegold-dark transition-colors">ติวภาษาอังกฤษ</a>
+          <a href="#general-section" data-i18n="navGeneral" class="text-sm font-medium text-charcoal hover:text-rosegold-dark transition-colors">โค้ชชิ่งทั่วไป</a>
+          <a href="#cabin-crew-section" data-i18n="navCabinCrew" class="text-sm font-medium text-charcoal hover:text-rosegold-dark transition-colors">โค้ชชิ่งแอร์</a>
+          <a href="#intel-section" data-i18n="navIntel" class="text-sm font-medium text-charcoal hover:text-rosegold-dark transition-colors">คลังข้อมูล</a>
+        </nav>
+
+        <!-- Desktop Language Switcher & Booking CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <div role="group" aria-label="Language switcher" class="inline-flex items-center p-1 rounded-full bg-white border border-rosegold-light shadow-sm">
+            <button type="button" data-lang="th" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">ไทย</button>
+            <button type="button" data-lang="lo" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">ລາວ</button>
+            <button type="button" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">EN</button>
+          </div>
+
+          <a href="#booking-section" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white text-sm font-medium shadow-luxe hover:opacity-95 transition-all">
+            <span data-i18n="navBookCta">จองคิวโค้ชชิ่ง</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile / Tablet Compact Controls -->
+        <div class="flex lg:hidden items-center gap-2">
+          <div role="group" aria-label="Mobile language switcher" class="inline-flex items-center p-0.5 rounded-full bg-white border border-rosegold-light shadow-sm">
+            <button type="button" data-lang="th" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all">ไทย</button>
+            <button type="button" data-lang="lo" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all">ລາວ</button>
+            <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all">EN</button>
+          </div>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="p-2.5 rounded-xl text-charcoal hover:bg-rosegold-light/50 focus:outline-none transition-colors">
+            <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden bg-pearl/95 backdrop-blur-md border-b border-rosegold-light px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <div class="flex items-center justify-between px-3 py-2 rounded-2xl bg-pearl-soft border border-rosegold-light/70">
+        <span data-i18n="mobileLangLabel" class="text-xs font-semibold text-charcoal">เลือกภาษา (Language):</span>
+        <div role="group" aria-label="Drawer language switcher" class="inline-flex items-center gap-1">
+          <button type="button" data-lang="th" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">ไทย</button>
+          <button type="button" data-lang="lo" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">ລາວ</button>
+          <button type="button" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all">EN</button>
+        </div>
+      </div>
+
+      <a href="#mindset-section" data-i18n="mLinkMindset" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-rosegold-light/40">ปรับมายเซ็ต &amp; ควบคุมอารมณ์ (Mindset Reset)</a>
+      <a href="#english-section" data-i18n="mLinkEnglish" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-rosegold-light/40">ติวสอนภาษาอังกฤษ (English Coaching)</a>
+      <a href="#general-section" data-i18n="mLinkGeneral" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-rosegold-light/40">โค้ชชิ่งทั่วไป &amp; สายงานอื่น (Beyond Aviation)</a>
+      <a href="#cabin-crew-section" data-i18n="mLinkCabinCrew" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-rosegold-light/40">โค้ชชิ่งแอร์โฮสเตส (Cabin Crew Coaching)</a>
+      <a href="#intel-section" data-i18n="mLinkIntel" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-rosegold-light/40">คลังข้อมูล &amp; เช็กลิสต์เตรียมตัว</a>
+      <div class="pt-1">
+        <a href="#booking-section" data-i18n="mobileBookBtn" class="mobile-nav-link w-full flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white text-sm font-medium shadow-md">
+          จองคิวโค้ชชิ่งทันที
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION & 3 PILLARS
+       ========================================================= -->
+  <section id="hero" class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 bg-gradient-to-br from-skysoft-light via-pearl to-rosegold-light/55 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Hero Copy -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-rosegold-light shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-rosegold-dark"></span>
+            <span data-i18n="heroBadge" class="text-xs font-medium text-rosegold-dark tracking-wide">
+              Mindset Coaching • English Coaching • General &amp; Cabin Crew Studio
+            </span>
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-[1.12]">
+            Sky Smile Slay Studio
+            <span data-i18n="heroSubtitle" class="block italic text-rosegold-dark mt-1">
+              Clarity, Voice &amp; Presence for Every Goal
+            </span>
+          </h1>
+
+          <p data-i18n="heroDesc" class="text-sm sm:text-base text-taupe leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            สตูดิโอโค้ชชิ่งที่เริ่มต้นจากการปรับมายเซ็ตและพลังใจ เสริมทักษะภาษาอังกฤษเพื่อชีวิต การทำงาน การสัมภาษณ์ และการทำงานบนฟ้า พร้อมโค้ชชิ่งสำหรับสายงานทั่วไปและสายการบิน
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#mindset-section" data-i18n="heroPrimaryCta" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white text-sm font-medium shadow-luxe hover:opacity-95 transition-all text-center">
+              เริ่มปรับมายเซ็ต &amp; ดูคอร์ส
+            </a>
+            <a href="#booking-section" data-i18n="heroSecondaryCta" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white text-charcoal border border-rosegold-accent hover:border-rosegold-dark text-sm font-medium shadow-sm transition-all text-center">
+              จองคิวโค้ชชิ่ง
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Multi-Track Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border border-rosegold-light shadow-luxe animate-gentle-float">
+            <div class="flex items-center justify-between border-b border-rosegold-light/70 pb-4 mb-5 gap-2">
+              <div>
+                <span data-i18n="heroCardEyebrow" class="text-xs font-semibold uppercase tracking-wider text-skysoft-deep">All-In Coaching Studio</span>
+                <h2 data-i18n="heroCardTitle" class="font-editorial text-2xl font-bold text-charcoal">4 Coaching Pathways</h2>
+              </div>
+              <span data-i18n="heroCardPill" class="px-3 py-1 rounded-full text-xs font-semibold bg-rosegold-light text-rosegold-dark shrink-0">
+                Mindset • EN • General • Crew
+              </span>
+            </div>
+            <ul class="space-y-3 text-xs sm:text-sm text-taupe">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-skysoft-light text-skysoft-deep font-semibold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <span data-i18n="heroBullet1">Mindset &amp; Emotional Reset — ปลดล็อกความกดดัน สร้างความมั่นใจและมองมุมใหม่ได้จริง</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-rosegold-light text-rosegold-dark font-semibold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <span data-i18n="heroBullet2">English Coaching — สื่อสารคล่อง ตอบคำถามสัมภาษณ์ พรีเซนต์ และใช้ภาษาอังกฤษในชีวิตจริง</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-skysoft-light text-skysoft-deep font-semibold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <span data-i18n="heroBullet3">General &amp; Cabin Crew Coaching — ปั้นแบรนด์ส่วนตัว พูดในที่สาธารณะ เปลี่ยนสายงาน และโค้ชชิ่งแอร์โฮสเตส</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3 Pillars: Mindset & Clarity • English & Voice • Signature Presence -->
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white/90 rounded-2xl p-6 border border-skysoft/80 shadow-glass">
+          <div class="flex items-center justify-between mb-3 gap-2">
+            <span class="font-editorial text-xl sm:text-2xl font-bold text-skysoft-deep">01. MINDSET &amp; CLARITY</span>
+            <span data-i18n="pillar1Badge" class="text-xs font-medium px-3 py-1 rounded-full bg-skysoft-light text-charcoal">Inner Strength</span>
+          </div>
+          <h3 data-i18n="pillar1Title" class="text-base font-semibold text-charcoal mb-1.5">ปรับมายเซ็ต &amp; ความชัดเจนในเป้าหมาย</h3>
+          <p data-i18n="pillar1Desc" class="text-xs sm:text-sm text-taupe leading-relaxed">
+            จัดระเบียบความคิด ลดความกังวลและอาการกดดันตัวเอง ไม่ว่าจะเตรียมตัวเปลี่ยนสายงาน สอบสัมภาษณ์ หรือวางทิศทางชีวิตใหม่
+          </p>
+        </div>
+
+        <div class="bg-white/90 rounded-2xl p-6 border border-rosegold-light shadow-glass">
+          <div class="flex items-center justify-between mb-3 gap-2">
+            <span class="font-editorial text-xl sm:text-2xl font-bold text-rosegold-dark">02. ENGLISH &amp; VOICE</span>
+            <span data-i18n="pillar2Badge" class="text-xs font-medium px-3 py-1 rounded-full bg-rosegold-light/70 text-rosegold-dark">Confident English</span>
+          </div>
+          <h3 data-i18n="pillar2Title" class="text-base font-semibold text-charcoal mb-1.5">ติวภาษาอังกฤษเพื่อการสื่อสารจริง</h3>
+          <p data-i18n="pillar2Desc" class="text-xs sm:text-sm text-taupe leading-relaxed">
+            ฝึกพูดภาษาอังกฤษอย่างเป็นธรรมชาติ ตอบคำถามสัมภาษณ์ พรีเซนต์งาน สื่อสารกับชาวต่างชาติ และเตรียมพร้อมสำหรับสายการบินหรือสายงานสากล
+          </p>
+        </div>
+
+        <div class="bg-white/90 rounded-2xl p-6 border border-rosegold-accent shadow-glass">
+          <div class="flex items-center justify-between mb-3 gap-2">
+            <span class="font-editorial text-xl sm:text-2xl font-bold text-charcoal">03. SIGNATURE PRESENCE</span>
+            <span data-i18n="pillar3Badge" class="text-xs font-medium px-3 py-1 rounded-full bg-pearl-soft text-charcoal border border-rosegold-light">Poise &amp; Craft</span>
+          </div>
+          <h3 data-i18n="pillar3Title" class="text-base font-semibold text-charcoal mb-1.5">บุคลิกภาพ พอร์ตโฟลิโอ &amp; เส้นทางติดปีก</h3>
+          <p data-i18n="pillar3Desc" class="text-xs sm:text-sm text-taupe leading-relaxed">
+            ต่อยอดสู่บุคลิกภาพหน้ากล้อง การพูดต่อหน้าผู้คน การสร้างตัวตน และโค้ชชิ่งแอร์โฮสเตสแบบเจาะลึกทั้งรายวิชา ตัวต่อตัว และกลุ่มย่อย
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. DEDICATED MINDSET & EMOTIONAL MASTERY + 60s RESET
+       ========================================================= -->
+  <section id="mindset-section" class="py-20 lg:py-24 bg-gradient-to-b from-pearl-soft via-pearl to-skysoft-light/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span data-i18n="mindsetTag" class="inline-block px-4 py-1.5 rounded-full bg-rosegold-light/80 text-rosegold-dark text-xs font-semibold tracking-wide">
+          Mindset &amp; Emotional Mastery
+        </span>
+        <h2 data-i18n="mindsetTitle" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+          ปรับมายเซ็ต &amp; ควบคุมอารมณ์
+        </h2>
+        <p data-i18n="mindsetSubtitle" class="text-sm sm:text-base text-taupe">
+          เริ่มต้นจากข้างในให้มั่นคง ไม่ว่าจะเจอความกดดัน เปลี่ยนเส้นทางชีวิต หรือเตรียมลงสนามสำคัญ ก็รับมือได้อย่างสงบและมีพลัง
+        </p>
+      </div>
+
+      <!-- Core Mindset Pillars -->
+      <div id="mindset-pillars-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12"></div>
+
+      <!-- Interactive 60-Second Mindset Reset Selector -->
+      <div class="bg-white/95 rounded-3xl p-6 sm:p-10 border border-rosegold-light shadow-luxe">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <div class="lg:col-span-5 space-y-4">
+            <span data-i18n="resetEyebrow" class="inline-block px-3.5 py-1 rounded-full bg-skysoft-light text-skysoft-deep text-xs font-semibold">
+              Interactive Tool
+            </span>
+            <h3 data-i18n="resetTitle" class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal">
+              60-Second Mindset Reset
+            </h3>
+            <p data-i18n="resetDesc" class="text-xs sm:text-sm text-taupe leading-relaxed">
+              เลือกสถานการณ์ที่คุณกำลังเผชิญอยู่ตอนนี้ เพื่อเปลี่ยนมุมมองและตั้งสติใหม่ภายใน 60 วินาที
+            </p>
+
+            <div id="mindset-trigger-buttons" class="flex flex-wrap gap-2 pt-1"></div>
+          </div>
+
+          <!-- Safe DOM-Updated Reframe Box -->
+          <div id="mindset-reframe-box" class="lg:col-span-7 rounded-2xl p-6 sm:p-7 bg-gradient-to-br from-skysoft-light/65 via-pearl-soft to-rosegold-light/55 border border-rosegold-accent space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span id="reframe-situation-badge" class="text-xs font-semibold px-3 py-1 rounded-full bg-white text-rosegold-dark border border-rosegold-light"></span>
+              <span data-i18n="reframeTimerLabel" class="text-xs font-medium text-skysoft-deep">60s Reframe</span>
+            </div>
+            <h4 id="reframe-headline" class="font-editorial text-2xl font-bold text-charcoal"></h4>
+            <p id="reframe-body" class="text-xs sm:text-sm text-taupe leading-relaxed"></p>
+            <div class="p-4 rounded-xl bg-white/90 border border-rosegold-light/80">
+              <p id="reframe-action-label" class="text-xs font-semibold text-rosegold-dark mb-1"></p>
+              <p id="reframe-action-text" class="text-xs sm:text-sm font-medium text-charcoal"></p>
+            </div>
+            <div class="pt-1">
+              <button id="mindset-book-btn" type="button" data-i18n="mindsetBookBtn" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white text-xs sm:text-sm font-medium shadow-md hover:opacity-95 transition-all">
+                จองคิวโค้ชชิ่งปรับมายเซ็ต
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. DEDICATED ENGLISH COACHING SECTION
+       ========================================================= -->
+  <section id="english-section" class="py-20 lg:py-24 bg-gradient-to-br from-skysoft-light/65 via-pearl to-rosegold-light/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span data-i18n="englishTag" class="inline-block px-4 py-1.5 rounded-full bg-white border border-rosegold-light text-rosegold-dark text-xs font-semibold tracking-wide shadow-sm">
+          English Coaching Studio
+        </span>
+        <h2 data-i18n="englishTitle" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+          ติวสอนภาษาอังกฤษเพื่อชีวิต การทำงาน &amp; สัมภาษณ์
+        </h2>
+        <p data-i18n="englishSubtitle" class="text-sm sm:text-base text-taupe">
+          พัฒนาทักษะภาษาอังกฤษแบบเน้นใช้งานจริง ทั้งการสนทนาประจำวัน การตอบคำถามสัมภาษณ์ การพรีเซนต์ และภาษาอังกฤษสำหรับสายงานหรือสายการบิน
+        </p>
+      </div>
+
+      <div id="english-courses-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. BEYOND-AVIATION / GENERAL COACHING SECTION
+       ========================================================= -->
+  <section id="general-section" class="py-20 lg:py-24 bg-pearl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span data-i18n="generalTag" class="inline-block px-4 py-1.5 rounded-full bg-rosegold-light/80 text-rosegold-dark text-xs font-semibold tracking-wide">
+          General &amp; Beyond-Aviation Coaching
+        </span>
+        <h2 data-i18n="generalTitle" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+          โค้ชชิ่งสายงานทั่วไป &amp; การพัฒนาตัวเอง
+        </h2>
+        <p data-i18n="generalSubtitle" class="text-sm sm:text-base text-taupe">
+          สำหรับผู้ที่ไม่ได้สมัครแอร์โฮสเตสแต่อยากยกระดับตัวตน ความมั่นใจ การพูดหน้ากล้องหรือในที่สาธารณะ และการวางทิศทางชีวิตหรืออาชีพ
+        </p>
+      </div>
+
+      <div id="general-courses-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. CABIN CREW COACHING (PARTS 1, 2 & 3)
+       ========================================================= -->
+  <section id="cabin-crew-section" class="py-20 lg:py-24 bg-gradient-to-b from-pearl-soft via-pearl to-skysoft-light/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- PART 1: A LA CARTE MENU (10 SUBJECTS) -->
+      <div id="alacarte-subsection">
+        <div class="text-center max-w-4xl mx-auto mb-8 space-y-3">
+          <span data-i18n="part1Tag" class="inline-block px-4 py-1.5 rounded-full bg-rosegold-light/80 text-rosegold-dark text-xs font-semibold tracking-wide">
+            Cabin Crew Coaching • Part 1: A la Carte Menu (10 วิชา)
+          </span>
+          <h2 data-i18n="part1Title" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+            คลาสเรียนแยกหัวข้อ 10 วิชา
+          </h2>
+          <p data-i18n="part1Subtitle" class="text-sm sm:text-base text-taupe">
+            เลือกเรียนเฉพาะหัวข้อที่ต้องการเสริมได้ตามเป้าหมาย ทั้งเมคอัพ แนะนำตัว มายเซ็ต บุคลิกภาพ ตอบคำถาม ข้อสอบ/Role Play จิตวิทยาผู้โดยสาร เรซูเม่/รูปถ่าย และ Mock Interview
+          </p>
+        </div>
+
+        <!-- View Switcher: Cards vs Table -->
+        <div class="flex items-center justify-center gap-3 mb-10">
+          <button id="btn-view-cards" type="button" aria-pressed="true" data-i18n="viewCardsBtn" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-md transition-all">
+            มุมมองการ์ด (Cards)
+          </button>
+          <button id="btn-view-table" type="button" aria-pressed="false" data-i18n="viewTableBtn" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all">
+            มุมมองตาราง (Table)
+          </button>
+        </div>
+
+        <!-- Cards View Container -->
+        <div id="alacarte-cards-view" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+        <!-- Table View Container -->
+        <div id="alacarte-table-view" class="hidden bg-white rounded-3xl border border-rosegold-light shadow-luxe overflow-hidden">
+          <div class="px-6 py-4 bg-pearl-soft border-b border-rosegold-light text-xs sm:text-sm font-semibold text-charcoal">
+            <span data-i18n="tableCaption">ตารางสรุปคลาสเรียนแยกหัวข้อ (ลำดับ 1–10)</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-skysoft-light/60 border-b border-rosegold-light text-xs font-semibold text-charcoal">
+                  <th data-i18n="thOrder" class="py-3.5 px-4 text-center w-16">ลำดับ</th>
+                  <th data-i18n="thName" class="py-3.5 px-4 min-w-[210px]">ชื่อคลาส</th>
+                  <th data-i18n="thDuration" class="py-3.5 px-4 whitespace-nowrap">ระยะเวลา</th>
+                  <th data-i18n="thPrice" class="py-3.5 px-4 whitespace-nowrap">ราคา</th>
+                  <th data-i18n="thSuitable" class="py-3.5 px-4 min-w-[270px]">เหมาะกับใคร</th>
+                  <th data-i18n="thAction" class="py-3.5 px-4 text-right whitespace-nowrap">เลือกคลาส</th>
+                </tr>
+              </thead>
+              <tbody id="alacarte-table-body" class="divide-y divide-rosegold-light/60 text-xs sm:text-sm"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART 2: PRIVATE 1-ON-1 COACHING (3 PACKAGES) -->
+      <div id="private-subsection">
+        <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+          <span data-i18n="part2Tag" class="inline-block px-4 py-1.5 rounded-full bg-white border border-rosegold-light text-rosegold-dark text-xs font-semibold tracking-wide shadow-sm">
+            Cabin Crew Coaching • Part 2: Private 1-on-1 Coaching (3 แพ็กเกจ)
+          </span>
+          <h2 data-i18n="part2Title" class="font-editorial text-3xl sm:text-4xl font-bold text-charcoal">
+            แพ็กเกจเรียนตัวต่อตัว
+          </h2>
+          <p data-i18n="part2Subtitle" class="text-sm sm:text-base text-taupe">
+            โค้ชชิ่งส่วนตัวแบบตัวต่อตัว วางกลยุทธ์และฝึกซ้อมเฉพาะบุคคล กดดูรายละเอียดหรือเลือกแพ็กเกจลงฟอร์มจองได้ทันที
+          </p>
+        </div>
+
+        <div id="private-packages-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch"></div>
+      </div>
+
+      <!-- PART 3: SMALL GROUP COACHING (3–4 PEOPLE) -->
+      <div id="group-subsection" class="max-w-6xl mx-auto">
+        <div class="bg-gradient-to-r from-skysoft-light via-white to-rosegold-light/65 rounded-3xl p-7 sm:p-10 lg:p-12 border border-rosegold-accent shadow-luxe">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+            <div class="lg:col-span-7 space-y-4">
+              <span data-i18n="part3Tag" class="inline-block px-4 py-1.5 rounded-full bg-white border border-rosegold-light text-rosegold-dark text-xs font-semibold">
+                Cabin Crew Coaching • Part 3: Small Group Coaching
+              </span>
+              <h2 data-i18n="part3Title" class="font-editorial text-3xl sm:text-4xl font-bold text-charcoal">
+                แพ็กเกจกลุ่มย่อย (3–4 คน)
+              </h2>
+              <p data-i18n="part3Meta" class="text-sm sm:text-base font-semibold text-rosegold-dark">
+                3–4 คน • 10 ชม. • 13,900 บาท ต่อท่าน
+              </p>
+              <div class="p-4 rounded-2xl bg-white/90 border border-rosegold-light/70 text-xs sm:text-sm">
+                <p data-i18n="contentLabel" class="font-semibold text-charcoal mb-1">เนื้อหา:</p>
+                <p data-i18n="part3Content" class="text-taupe leading-relaxed">
+                  ครอบคลุมตั้งแต่การแต่งหน้า แนะนำตัว วางบุคลิก ตอบคำถาม จิตวิทยาการรับมือคน ตรวจเรซูเม่ และ Mock Interview
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-white/95 rounded-2xl p-6 border border-rosegold-light shadow-glass space-y-5">
+              <div class="text-xs sm:text-sm">
+                <p data-i18n="suitableLabel" class="font-semibold text-charcoal mb-1.5">เหมาะกับใคร:</p>
+                <p data-i18n="part3Suitable" class="text-taupe leading-relaxed">
+                  ผู้ที่มองหาคอร์สเนื้อหาครบถ้วนในกลุ่มขนาดเล็ก ได้ฝึกซ้อมบรรยากาศการทำงานเป็นทีม (Group Discussion) ร่วมกับเพื่อนร่วมคลาสจริง และเรียนรู้จุดแข็ง-จุดอ่อนจากเพื่อนไปพร้อมกัน
+                </p>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-2.5">
+                <button id="group-detail-btn" type="button" data-i18n="detailBtn" class="flex-1 py-3 px-4 rounded-full bg-white hover:bg-pearl-soft text-charcoal border border-rosegold-light font-medium text-xs sm:text-sm transition-all">
+                  ดูรายละเอียด
+                </button>
+                <button id="group-select-btn" type="button" data-i18n="part3SelectBtn" class="flex-1 py-3 px-4 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white font-medium text-xs sm:text-sm shadow-luxe hover:opacity-95 transition-all">
+                  เลือกกลุ่มย่อย
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. CREW INTEL & KNOWLEDGE HUB + PRE-WING READINESS CHECKLIST
+       ========================================================= -->
+  <section id="intel-section" class="py-20 lg:py-24 bg-gradient-to-b from-skysoft-light/45 via-pearl to-rosegold-light/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+        <span data-i18n="intelTag" class="inline-block px-4 py-1.5 rounded-full bg-white border border-rosegold-light text-rosegold-dark text-xs font-semibold">
+          Crew Intel &amp; Knowledge Hub
+        </span>
+        <h2 data-i18n="intelTitle" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+          คลังข้อมูลติดปีก &amp; เช็กลิสต์เตรียมตัว
+        </h2>
+        <p data-i18n="intelSubtitle" class="text-sm sm:text-base text-taupe">
+          อ่านลำดับขั้นวันคัดเลือก มาตรฐานกรูมมิ่ง การตอบคำถามภาษาอังกฤษและทั่วไป ภาพรวมชีวิตลูกเรือ และเช็กความพร้อมก่อนวันลงสนามจริง
+        </p>
+      </div>
+
+      <!-- 4 Interactive Tabs -->
+      <div role="tablist" aria-label="Crew Intel Tabs" class="flex flex-wrap items-center justify-center gap-2.5 mb-8">
+        <button id="tab-btn-timeline" type="button" role="tab" aria-selected="true" data-tab="timeline" data-i18n="tabTimeline" class="intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-md transition-all">
+          1. Assessment Day Timeline
+        </button>
+        <button id="tab-btn-grooming" type="button" role="tab" aria-selected="false" data-tab="grooming" data-i18n="tabGrooming" class="intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all">
+          2. Grooming &amp; Skin/Hair Standards
+        </button>
+        <button id="tab-btn-qa" type="button" role="tab" aria-selected="false" data-tab="qa" data-i18n="tabQa" class="intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all">
+          3. Aviation &amp; General English Q&amp;A
+        </button>
+        <button id="tab-btn-duty" type="button" role="tab" aria-selected="false" data-tab="duty" data-i18n="tabDuty" class="intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all">
+          4. Flight Duty &amp; Lifestyle Reality Check
+        </button>
+      </div>
+
+      <!-- Dynamic Tab Panel Container -->
+      <div id="intel-panel-box" class="bg-white/95 rounded-3xl p-6 sm:p-10 border border-rosegold-light shadow-luxe"></div>
+
+      <!-- Pre-Wing Readiness Interactive Checklist -->
+      <div class="mt-8 bg-white/95 rounded-3xl p-6 sm:p-8 border border-skysoft/80 shadow-glass">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-rosegold-light/70 pb-4 mb-5">
+          <div>
+            <span data-i18n="checklistEyebrow" class="text-xs font-semibold uppercase tracking-wider text-skysoft-deep">Pre-Wing Readiness</span>
+            <h3 data-i18n="checklistTitle" class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal">เช็กลิสต์เตรียมตัวก่อนวันสัมภาษณ์</h3>
+          </div>
+          <div id="checklist-progress-badge" class="px-4 py-1.5 rounded-full bg-rosegold-light/80 text-rosegold-dark text-xs sm:text-sm font-semibold self-start sm:self-auto">
+            0 / 5 Ready
+          </div>
+        </div>
+
+        <div id="checklist-items" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. BOOKING & CONTACT SECTION + BOARDING PASS CONFIRMED
+       ========================================================= -->
+  <section id="booking-section" class="py-20 lg:py-24 bg-gradient-to-br from-rosegold-light/45 via-pearl to-skysoft-light/65">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+        <span data-i18n="bookingTag" class="inline-block px-4 py-1.5 rounded-full bg-white border border-rosegold-light text-rosegold-dark text-xs font-semibold">
+          Booking &amp; Boarding Pass
+        </span>
+        <h2 data-i18n="bookingTitle" class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+          จองคิวโค้ชชิ่ง &amp; ติดต่อร่วมงาน
+        </h2>
+        <p data-i18n="bookingSubtitle" class="text-sm text-taupe">
+          เลือกหมวดบริการ วิชาหรือแพ็กเกจ วันเวลา และรับบัตรยืนยัน Boarding Pass ได้ทันที
+        </p>
+      </div>
+
+      <div class="bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-10 border border-rosegold-light shadow-luxe">
+        <form id="coaching-booking-form" novalidate class="space-y-5">
+
+          <div>
+            <label for="booking-category" data-i18n="labelCategory" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+              หมวดบริการ / การโค้ชชิ่ง *
+            </label>
+            <select id="booking-category" name="bookingCategory" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-rosegold">
+              <option id="opt-cat-mindset" value="mindset">Mindset Coaching (ปรับมายเซ็ต &amp; ควบคุมอารมณ์)</option>
+              <option id="opt-cat-english" value="english">English Coaching (ติวสอนภาษาอังกฤษ)</option>
+              <option id="opt-cat-general" value="general">General / Non-Aviation Coaching (โค้ชชิ่งสายงานทั่วไป)</option>
+              <option id="opt-cat-cabin" value="cabin">Cabin Crew Coaching (โค้ชชิ่งแอร์โฮสเตส)</option>
+              <option id="opt-cat-collab" value="collab">Brand / Content Collaboration (ติดต่อแบรนด์ / คอนเทนต์)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="booking-program" data-i18n="labelProgram" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+              โปรแกรม / วิชา / แพ็กเกจที่เลือก
+            </label>
+            <input id="booking-program" name="bookingProgram" type="text" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal placeholder:text-taupe/60 focus:outline-none focus:ring-2 focus:ring-rosegold" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="booking-name" data-i18n="labelName" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+                ชื่อ - นามสกุล *
+              </label>
+              <input id="booking-name" name="bookingName" type="text" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal placeholder:text-taupe/60 focus:outline-none focus:ring-2 focus:ring-rosegold" />
+            </div>
+            <div>
+              <label for="booking-contact" data-i18n="labelContact" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+                LINE ID / WhatsApp / เบอร์โทร / อีเมล *
+              </label>
+              <input id="booking-contact" name="bookingContact" type="text" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal placeholder:text-taupe/60 focus:outline-none focus:ring-2 focus:ring-rosegold" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="booking-date" data-i18n="labelDate" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+                วันที่ต้องการนัดหมาย *
+              </label>
+              <input id="booking-date" name="bookingDate" type="date" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-rosegold" />
+            </div>
+            <div>
+              <label for="booking-time" data-i18n="labelTime" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+                ช่วงเวลาที่สะดวก
+              </label>
+              <select id="booking-time" name="bookingTime" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-rosegold">
+                <option id="opt-time-morning" value="morning">ช่วงเช้า (10:00 - 12:00)</option>
+                <option id="opt-time-afternoon" value="afternoon">ช่วงบ่าย (13:00 - 16:00)</option>
+                <option id="opt-time-evening" value="evening">ช่วงเย็น (16:30 - 19:00)</option>
+                <option id="opt-time-flexible" value="flexible">ยืดหยุ่นตามตารางโค้ช</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="booking-note" data-i18n="labelNote" class="block text-xs sm:text-sm font-semibold text-charcoal mb-1.5">
+              เป้าหมายหรือรายละเอียดเพิ่มเติม
+            </label>
+            <textarea id="booking-note" name="bookingNote" rows="3" class="w-full px-4 py-3 rounded-xl bg-pearl-soft/80 border border-rosegold-light text-sm text-charcoal placeholder:text-taupe/60 focus:outline-none focus:ring-2 focus:ring-rosegold"></textarea>
+          </div>
+
+          <div id="booking-feedback" role="status" aria-live="polite" class="hidden rounded-2xl px-4 py-3 text-xs sm:text-sm font-medium bg-rosegold-light/70 text-rosegold-dark border border-rosegold"></div>
+
+          <button type="submit" data-i18n="submitBookingBtn" class="w-full py-4 px-6 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white font-semibold text-sm sm:text-base shadow-luxe hover:opacity-95 transition-all">
+            ยืนยันการจองคิว (Issue Boarding Pass)
+          </button>
+        </form>
+
+        <!-- Boarding Pass Confirmed Card -->
+        <div id="boarding-pass-card" class="hidden mt-8 rounded-3xl border-2 border-dashed border-rosegold bg-gradient-to-r from-skysoft-light/80 via-white to-rosegold-light/60 p-6 sm:p-8 shadow-glass">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-rosegold-light pb-4 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-skysoft-deep">Sky Smile Slay Studio</span>
+              <h3 class="font-editorial text-3xl font-bold text-rosegold-dark">Boarding Pass Confirmed</h3>
+            </div>
+            <span id="bp-code" class="inline-block px-3.5 py-1 rounded-full bg-white border border-rosegold-light text-xs font-semibold text-charcoal">
+              PASS #SSS-001
+            </span>
+          </div>
+
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <div>
+              <dt data-i18n="bpLabelName" class="text-taupe">ผู้จองคิว (Passenger)</dt>
+              <dd id="bp-name" class="font-semibold text-charcoal mt-0.5"></dd>
+            </div>
+            <div>
+              <dt data-i18n="bpLabelContact" class="text-taupe">ช่องทางติดต่อ (Contact)</dt>
+              <dd id="bp-contact" class="font-semibold text-charcoal mt-0.5"></dd>
+            </div>
+            <div>
+              <dt data-i18n="bpLabelCategory" class="text-taupe">หมวดบริการ (Category)</dt>
+              <dd id="bp-category" class="font-semibold text-charcoal mt-0.5"></dd>
+            </div>
+            <div>
+              <dt data-i18n="bpLabelProgram" class="text-taupe">โปรแกรม / วิชา / แพ็กเกจ (Selected Program)</dt>
+              <dd id="bp-program" class="font-semibold text-rosegold-dark mt-0.5"></dd>
+            </div>
+            <div>
+              <dt data-i18n="bpLabelDatetime" class="text-taupe">วันที่ &amp; ช่วงเวลา (Date &amp; Time)</dt>
+              <dd id="bp-datetime" class="font-semibold text-charcoal mt-0.5"></dd>
+            </div>
+            <div>
+              <dt data-i18n="bpLabelNote" class="text-taupe">หมายเหตุ (Notes)</dt>
+              <dd id="bp-note" class="font-semibold text-charcoal mt-0.5"></dd>
+            </div>
+          </dl>
+
+          <div class="mt-6 pt-4 border-t border-rosegold-light flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <p data-i18n="bpFooterNote" class="text-xs text-taupe">
+              ทีมงาน Sky Smile Slay Studio ได้รับข้อมูลเรียบร้อยแล้วและจะติดต่อกลับเพื่อยืนยันรายละเอียดค่ะ
+            </p>
+            <button id="bp-new-booking-btn" type="button" data-i18n="bpNewBookingBtn" class="px-5 py-2.5 rounded-full bg-white text-charcoal border border-rosegold hover:bg-rosegold-light/40 text-xs sm:text-sm font-medium transition-all shrink-0">
+              จองคิวเพิ่มเติม
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-charcoal text-pearl py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <span class="font-editorial text-xl font-bold tracking-wide text-white">SKY SMILE SLAY STUDIO</span>
+        <span data-i18n="footerTagline" class="block sm:inline sm:ml-3 text-pearl/70">Mindset • English • General &amp; Cabin Crew Coaching</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-pearl/80">
+        <a href="#mindset-section" data-i18n="navMindset" class="hover:text-rosegold-accent transition-colors">มายเซ็ต</a>
+        <a href="#english-section" data-i18n="navEnglish" class="hover:text-rosegold-accent transition-colors">ติวภาษาอังกฤษ</a>
+        <a href="#general-section" data-i18n="navGeneral" class="hover:text-rosegold-accent transition-colors">โค้ชชิ่งทั่วไป</a>
+        <a href="#cabin-crew-section" data-i18n="navCabinCrew" class="hover:text-rosegold-accent transition-colors">โค้ชชิ่งแอร์</a>
+        <a href="#booking-section" data-i18n="footerBook" class="hover:text-rosegold-accent transition-colors">จองคิว</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       9. DETAIL MODAL
+       ========================================================= -->
+  <div id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/55 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 border border-rosegold-light shadow-luxe space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 border-b border-rosegold-light/70 pb-4">
+        <div>
+          <span id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-skysoft-light text-rosegold-dark text-xs font-semibold mb-2"></span>
+          <h3 id="modal-title" class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal leading-snug"></h3>
+          <p id="modal-price-meta" class="text-sm font-semibold text-rosegold-dark mt-1"></p>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close modal" class="p-2 rounded-full text-taupe hover:text-charcoal hover:bg-pearl-soft transition-colors shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="space-y-3 text-xs sm:text-sm">
+        <div class="p-4 rounded-2xl bg-pearl-soft border border-rosegold-light/70">
+          <p id="modal-content-label" class="font-semibold text-charcoal mb-1"></p>
+          <p id="modal-content-text" class="text-taupe leading-relaxed"></p>
+        </div>
+        <div class="p-4 rounded-2xl bg-skysoft-light/55 border border-skysoft/70">
+          <p id="modal-suitable-label" class="font-semibold text-charcoal mb-1"></p>
+          <p id="modal-suitable-text" class="text-taupe leading-relaxed"></p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-end gap-3 pt-2">
+        <button id="modal-cancel-btn" type="button" data-i18n="modalCloseBtn" class="px-5 py-2.5 rounded-full bg-white text-charcoal border border-rosegold-light hover:bg-pearl-soft text-xs sm:text-sm font-medium transition-all">
+          ปิดหน้าต่าง
+        </button>
+        <button id="modal-select-btn" type="button" data-i18n="modalBookBtn" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white text-xs sm:text-sm font-medium shadow-luxe hover:opacity-95 transition-all">
+          เลือกโปรแกรมนี้
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       10. MULTI-LANGUAGE DATA & SAFE DOM APPLICATION SCRIPT
+       ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const TRANSLATIONS = {
+        th: {
+          htmlLang: 'th',
+          pageTitle: 'Sky Smile Slay Studio — มายเซ็ต ภาษาอังกฤษ โค้ชชิ่งทั่วไป & แอร์โฮสเตส',
+          brandSubtitle: 'Mindset • English • General & Cabin Crew Coaching',
+          navMindset: 'มายเซ็ต',
+          navEnglish: 'ติวภาษาอังกฤษ',
+          navGeneral: 'โค้ชชิ่งทั่วไป',
+          navCabinCrew: 'โค้ชชิ่งแอร์',
+          navIntel: 'คลังข้อมูล',
+          navBookCta: 'จองคิวโค้ชชิ่ง',
+          mobileLangLabel: 'เลือกภาษา (Language):',
+          mLinkMindset: 'ปรับมายเซ็ต & ควบคุมอารมณ์ (Mindset Reset)',
+          mLinkEnglish: 'ติวสอนภาษาอังกฤษ (English Coaching)',
+          mLinkGeneral: 'โค้ชชิ่งสายงานทั่วไป (General / Non-Aviation)',
+          mLinkCabinCrew: 'โค้ชชิ่งแอร์โฮสเตส (Cabin Crew Coaching)',
+          mLinkIntel: 'คลังข้อมูล & เช็กลิสต์เตรียมตัว',
+          mobileBookBtn: 'จองคิวโค้ชชิ่งทันที',
+          heroBadge: 'Mindset Coaching • English Coaching • General & Cabin Crew Studio',
+          heroSubtitle: 'Clarity, Voice & Presence for Every Goal',
+          heroDesc: 'สตูดิโอโค้ชชิ่งที่เริ่มต้นจากการปรับมายเซ็ตและพลังใจ เสริมทักษะภาษาอังกฤษเพื่อชีวิต การทำงาน การสัมภาษณ์ และการทำงานบนฟ้า พร้อมโค้ชชิ่งสำหรับสายงานทั่วไปและสายการบิน',
+          heroPrimaryCta: 'เริ่มปรับมายเซ็ต & ดูคอร์ส',
+          heroSecondaryCta: 'จองคิวโค้ชชิ่ง',
+          heroCardEyebrow: 'All-In Coaching Studio',
+          heroCardTitle: '4 Coaching Pathways',
+          heroCardPill: 'Mindset • EN • General • Crew',
+          heroBullet1: 'Mindset & Emotional Reset — ปลดล็อกความกดดัน สร้างความมั่นใจและมองมุมใหม่ได้จริง',
+          heroBullet2: 'English Coaching — สื่อสารคล่อง ตอบคำถามสัมภาษณ์ พรีเซนต์ และใช้ภาษาอังกฤษในชีวิตจริง',
+          heroBullet3: 'General & Cabin Crew Coaching — ปั้นแบรนด์ส่วนตัว พูดในที่สาธารณะ เปลี่ยนสายงาน และโค้ชชิ่งแอร์โฮสเตส',
+          pillar1Badge: 'Inner Strength',
+          pillar1Title: 'ปรับมายเซ็ต & ความชัดเจนในเป้าหมาย',
+          pillar1Desc: 'จัดระเบียบความคิด ลดความกังวลและอาการกดดันตัวเอง ไม่ว่าจะเตรียมตัวเปลี่ยนสายงาน สอบสัมภาษณ์ หรือวางทิศทางชีวิตใหม่',
+          pillar2Badge: 'Confident English',
+          pillar2Title: 'ติวภาษาอังกฤษเพื่อการสื่อสารจริง',
+          pillar2Desc: 'ฝึกพูดภาษาอังกฤษอย่างเป็นธรรมชาติ ตอบคำถามสัมภาษณ์ พรีเซนต์งาน สื่อสารกับชาวต่างชาติ และเตรียมพร้อมสำหรับสายการบินหรือสายงานสากล',
+          pillar3Badge: 'Poise & Craft',
+          pillar3Title: 'บุคลิกภาพ พอร์ตโฟลิโอ & เส้นทางติดปีก',
+          pillar3Desc: 'ต่อยอดสู่บุคลิกภาพหน้ากล้อง การพูดต่อหน้าผู้คน การสร้างตัวตน และโค้ชชิ่งแอร์โฮสเตสแบบเจาะลึกทั้งรายวิชา ตัวต่อตัว และกลุ่มย่อย',
+          mindsetTag: 'Mindset & Emotional Mastery',
+          mindsetTitle: 'ปรับมายเซ็ต & ควบคุมอารมณ์',
+          mindsetSubtitle: 'เริ่มต้นจากข้างในให้มั่นคง ไม่ว่าจะเจอความกดดัน เปลี่ยนเส้นทางชีวิต หรือเตรียมลงสนามสำคัญ ก็รับมือได้อย่างสงบและมีพลัง',
+          mindsetPillars: [
+            {
+              title: 'Self-Belief & Calm Under Pressure',
+              desc: 'เปลี่ยนความกังวลและเสียงวิจารณ์ในหัวให้เป็นความมั่นคง ตั้งสติและคุมอารมณ์ได้ดีขึ้นเมื่อเผชิญสถานการณ์ตึงเครียด'
+            },
+            {
+              title: 'Reframing Setbacks & Doubt',
+              desc: 'มองความผิดหวังหรือการถูกปฏิเสธให้เป็นข้อมูลเพื่อปรับกลยุทธ์ ไม่จมอยู่กับความท้อแท้และกลับมาลงมือทำได้อย่างต่อเนื่อง'
+            },
+            {
+              title: 'Clarity, Boundaries & Purpose',
+              desc: 'จัดลำดับความสำคัญ ตั้งขอบเขตดูแลพลังงานตัวเอง และกำหนดเป้าหมายที่สอดคล้องกับตัวตนและไลฟ์สไตล์ของคุณ'
+            }
+          ],
+          mindsetRateSummary: 'เรทโค้ชชิ่งปรับมายเซ็ต (1-on-1): รายครั้ง 1.5 ชม. 4,500 บาท • แพ็ก 3 ครั้ง (4.5 ชม.) 11,900 บาท',
+          mindsetSessionOption: 'Mindset & Emotional Reset Session (1-on-1 • 1.5 ชม. — 4,500 บาท)',
+          mindsetBundleOption: 'Mindset Reset Bundle 3 Sessions (1-on-1 • 4.5 ชม. — 11,900 บาท)',
+          resetEyebrow: 'Interactive Tool',
+          resetTitle: '60-Second Mindset Reset',
+          resetDesc: 'เลือกสถานการณ์ที่คุณกำลังเผชิญอยู่ตอนนี้ เพื่อเปลี่ยนมุมมองและตั้งสติใหม่ภายใน 60 วินาที พร้อมเลือกเรทโค้ชชิ่งปรับมายเซ็ตที่เหมาะกับคุณ',
+          reframeTimerLabel: '60s Reframe',
+          reframeActionLabel: 'ก้าวเล็กๆ ที่ทำได้ทันที (Next Action):',
+          mindsetBookBtn: 'จองคิวโค้ชชิ่งปรับมายเซ็ต',
+          mindsetTriggers: [
+            {
+              id: 'overwhelmed',
+              label: 'กดดัน & คิดมากเกินไป',
+              badge: 'Overwhelmed / Overthinking',
+              headline: 'คุณไม่จำเป็นต้องแก้ทุกอย่างให้เสร็จในนาทีเดียว',
+              body: 'สมองมักขยายปัญหาให้ใหญ่ขึ้นเวลาเราเหนื่อยหรือเร่งรีบ ลองแยกสิ่งที่ควบคุมได้ออกจากสิ่งที่อยู่นอกเหนือการควบคุม แล้วโฟกัสเพียงก้าวเดียวตรงหน้า',
+              action: 'หายใจเข้าลึก 4 วินาที กลั้น 2 วินาที ผ่อนลมหายใจออก 6 วินาที 3 รอบ แล้วเขียนสิ่งสำคัญที่สุดเพียง 1 ข้อที่จะทำในวันนี้'
+            },
+            {
+              id: 'rejection',
+              label: 'ท้อหลังโดนปฏิเสธหรือตกสัมภาษณ์',
+              badge: 'After Rejection / Setback',
+              headline: 'ผลลัพธ์ครั้งหนึ่งไม่ได้นิยามคุณค่าทั้งหมดของคุณ',
+              body: 'คำปฏิเสธบอกเพียงว่าจังหวะหรือความต้องการในเวลานั้นยังไม่ตรงกัน ไม่ได้แปลว่าคุณไม่มีความสามารถ ทุกครั้งที่ลองใหม่ คุณมีข้อมูลและประสบการณ์เพิ่มขึ้นเสมอ',
+              action: 'จดจุดที่ได้เรียนรู้ 1 ข้อ และจุดที่อยากปรับ 1 ข้อ จากนั้นพักใจให้เพียงพอก่อนวางแผนก้าวถัดไป'
+            },
+            {
+              id: 'stuck',
+              label: 'สับสนทิศทางชีวิตหรือเปลี่ยนสายงาน',
+              badge: 'Career / Life Crossroads',
+              headline: 'การเปลี่ยนทิศทางคือการเติบโต ไม่ใช่การเริ่มต้นใหม่จากศูนย์',
+              body: 'ทักษะการสื่อสาร การแก้ปัญหา และประสบการณ์ชีวิตที่คุณสะสมมาทั้งหมดสามารถต่อยอดได้เสมอ ไม่จำเป็นต้องมีคำตอบครบทุกข้อก่อนเริ่มก้าวแรก',
+              action: 'ลิสต์ 3 สิ่งที่คุณทำได้ดี และ 2 สิ่งที่คุณอยากลองเรียนรู้เพิ่มเติมในเดือนนี้'
+            },
+            {
+              id: 'stage-fear',
+              label: 'ประหม่าก่อนพูดหรือเข้าห้องสัมภาษณ์',
+              badge: 'Before Speaking / Interview',
+              headline: 'ความตื่นเต้นคือพลังงานที่บอกว่าคุณใส่ใจ',
+              body: 'แทนที่จะต่อต้านความตื่นเต้น ให้เปลี่ยนเป็นการเตรียมตัวให้พร้อมและสื่อสารด้วยความจริงใจ ผู้ฟังไม่ได้คาดหวังความสมบูรณ์แบบ แต่เชื่อมโยงกับความตั้งใจจริง',
+              action: 'ยืดไหล่ วางเท้าให้มั่นคง และซ้อมพูดประโยคเปิด 2 ประโยคแรกด้วยน้ำเสียงช้าลงและชัดเจนขึ้น'
+            }
+          ],
+          englishTag: 'English Coaching Studio',
+          englishTitle: 'ติวสอนภาษาอังกฤษเพื่อชีวิต การทำงาน & สัมภาษณ์',
+          englishSubtitle: 'พัฒนาทักษะภาษาอังกฤษแบบเน้นใช้งานจริง ทั้งการสนทนาประจำวัน การตอบคำถามสัมภาษณ์ การพรีเซนต์ และภาษาอังกฤษสำหรับสายงานหรือสายการบิน',
+          englishCourses: [
+            {
+              badge: 'English Coaching',
+              title: 'Conversational & Everyday English',
+              meta: '1.5 ชม. • 3,500 บาท • ติวสนทนาภาษาอังกฤษในชีวิตจริง',
+              priceLabel: '3,500 บาท',
+              durationLabel: '1.5 ชม.',
+              content: 'ฝึกฟัง-พูดโต้ตอบอย่างมั่นใจในสถานการณ์ประจำวัน การเดินทาง การใช้ชีวิตต่างประเทศ และการสื่อสารกับชาวต่างชาติโดยไม่กลัวผิดไวยากรณ์',
+              suitableFor: 'ผู้ที่เข้าใจภาษาอังกฤษได้บ้างแต่ไม่กล้าพูด เขินอาย หรือมักหยุดคิดนานเวลาต้องโต้ตอบแบบตัวต่อตัว',
+              programLabel: 'English Coaching: Conversational & Everyday English (1.5 ชม. • 3,500 บาท)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'English Interview & Q&A Coaching',
+              meta: '2 ชม. • 5,500 บาท • ติวภาษาอังกฤษเพื่อการสัมภาษณ์งาน & สายการบิน',
+              priceLabel: '5,500 บาท',
+              durationLabel: '2 ชม.',
+              content: 'ปั้นโครงสร้างคำตอบภาษาอังกฤษให้น่าสนใจ เป็นธรรมชาติ และตรงประเด็น ครอบคลุมการแนะนำตัว คำถามวัดทัศนคติ สถานการณ์แก้ปัญหา และบทบาทสมมติ',
+              suitableFor: 'ผู้ที่เตรียมสัมภาษณ์งานบริษัทต่างชาติ องค์กรสากล หรือสายการบิน ที่ต้องการเรียบเรียงคำตอบภาษาอังกฤษให้ฉลาดและมั่นใจ',
+              programLabel: 'English Coaching: English Interview & Q&A Coaching (2 ชม. • 5,500 บาท)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'Workplace, Presentation & Service English',
+              meta: '2 ชม. • 5,900 บาท • ภาษาอังกฤษเพื่อการทำงาน พรีเซนต์ & การบริการ',
+              priceLabel: '5,900 บาท',
+              durationLabel: '2 ชม.',
+              content: 'ฝึกภาษาอังกฤษสำหรับการนำเสนองาน การประชุม การเขียนอีเมล/ข้อความอย่างสุภาพ และการสื่อสารบริการลูกค้าหรือผู้โดยສານอย่างนุ่มนวล',
+              suitableFor: 'พนักงานออฟฟิศ ผู้ประกอบการ ฟรีแลนซ์ หรือผู้ที่ต้องใช้ภาษาอังกฤษในการทำงานและการบริการเป็นประจำ',
+              programLabel: 'English Coaching: Workplace, Presentation & Service English (2 ชม. • 5,900 บาท)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'โค้ชชิ่งสายงานทั่วไป & การพัฒนาตัวเอง',
+          generalSubtitle: 'สำหรับผู้ที่ไม่ได้สมัครแอร์โฮสเตสแต่อยากยกระดับตัวตน ความมั่นใจ การพูดหน้ากล้องหรือในที่สาธารณะ และการวางทิศทางชีวิตหรืออาชีพ',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: '2 ชม. • 6,200 บาท • ปั้นภาพลักษณ์ส่วนตัว & การพูดหน้ากล้อง',
+              priceLabel: '6,200 บาท',
+              durationLabel: '2 ชม.',
+              content: 'ออกแบบภาพลักษณ์ที่สอดคล้องกับตัวตนและเป้าหมาย ฝึกการสื่อสารหน้ากล้อง ท่าทาง สีหน้า น้ำเสียง และการจัดองค์ประกอบให้ดูน่าเชื่อถือและเป็นธรรมชาติ',
+              suitableFor: 'ครีเอเตอร์ เจ้าของแบรนด์ ผู้เชี่ยวชาญ หรือคนที่อยากเริ่มทำคอนเทนต์และสร้างตัวตนบนโลกออนไลน์อย่างมั่นใจ',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence (2 ชม. • 6,200 บาท)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: '2 ชม. • 5,800 บาท • เสริมความมั่นใจ บุคลิกภาพ & การพูดต่อหน้าผู้คน',
+              priceLabel: '5,800 บาท',
+              durationLabel: '2 ชม.',
+              content: 'ปรับท่วงทางการยืน การเดิน การสบตา และน้ำเสียงให้สง่างาม ฝึกจัดลำดับความคิดเวลาพูดในที่ประชุม พรีเซนต์ หรือพูดต่อหน้ากลุ่มคนโดยไม่ประหม่า',
+              suitableFor: 'ผู้ที่ต้องนำเสนอโปรเจกต์ พูดหน้าชั้น/หน้าเวที หรืออยากมีบุคลิกภาพที่สง่าและน่าฟังในชีวิตประจำวัน',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking (2 ชม. • 5,800 บาท)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: '2 ชม. • 6,000 บาท • โค้ชชิ่งวางแผนเปลี่ยนสายงาน & ทิศทางชีวิต',
+              priceLabel: '6,000 บาท',
+              durationLabel: '2 ชม.',
+              content: 'ทบทวนจุดแข็ง ประสบการณ์ และคุณค่าที่สำคัญกับคุณ วางแผนการย้ายสายงาน การสมัครงาน หรือการปรับสมดุลชีวิตและเป้าหมายระยะถัดไปอย่างเป็นระบบ',
+              suitableFor: 'ผู้ที่กำลังมองหาความเปลี่ยนแปลงในอาชีพหรือชีวิต อยากจัดระเบียบความคิดและมีแผนปฏิบัติที่ชัดเจน',
+              programLabel: 'General Coaching: Career & Life Transition Coaching (2 ชม. • 6,000 บาท)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'โค้ชชิ่งสายงานทั่วไป & การพัฒนาตัวเอง',
+          generalSubtitle: 'สำหรับผู้ที่ไม่ได้สมัครแอร์โฮสเตสแต่อยากยกระดับตัวตน ความมั่นใจ การพูดหน้ากล้องหรือในที่สาธารณะ และการวางทิศทางชีวิตหรืออาชีพ',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: 'ปั้นภาพลักษณ์ส่วนตัว & การพูดหน้ากล้อง',
+              content: 'ออกแบบภาพลักษณ์ที่สอดคล้องกับตัวตนและเป้าหมาย ฝึกการสื่อสารหน้ากล้อง ท่าทาง สีหน้า น้ำเสียง และการจัดองค์ประกอบให้ดูน่าเชื่อถือและเป็นธรรมชาติ',
+              suitableFor: 'ครีเอเตอร์ เจ้าของแบรนด์ ผู้เชี่ยวชาญ หรือคนที่อยากเริ่มทำคอนเทนต์และสร้างตัวตนบนโลกออนไลน์อย่างมั่นใจ',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: 'เสริมความมั่นใจ บุคลิกภาพ & การพูดต่อหน้าผู้คน',
+              content: 'ปรับท่วงทางการยืน การเดิน การสบตา และน้ำเสียงให้สง่างาม ฝึกจัดลำดับความคิดเวลาพูดในที่ประชุม พรีเซนต์ หรือพูดต่อหน้ากลุ่มคนโดยไม่ประหม่า',
+              suitableFor: 'ผู้ที่ต้องนำเสนอโปรเจกต์ พูดหน้าชั้น/หน้าเวที หรืออยากมีบุคลิกภาพที่สง่าและน่าฟังในชีวิตประจำวัน',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: 'โค้ชชิ่งวางแผนเปลี่ยนสายงาน & ทิศทางชีวิต',
+              content: 'ทบทวนจุดแข็ง ประสบการณ์ และคุณค่าที่สำคัญกับคุณ วางแผนการย้ายสายงาน การสมัครงาน หรือการปรับสมดุลชีวิตและเป้าหมายระยะถัดไปอย่างเป็นระบบ',
+              suitableFor: 'ผู้ที่กำลังมองหาความเปลี่ยนแปลงในอาชีพหรือชีวิต อยากจัดระเบียบความคิดและมีแผนปฏิบัติที่ชัดเจน',
+              programLabel: 'General Coaching: Career & Life Transition Coaching'
+            }
+          ],
+          part1Tag: 'Cabin Crew Coaching • Part 1: A la Carte Menu (10 วิชา)',
+          part1Title: 'คลาสเรียนแยกหัวข้อ 10 วิชา',
+          part1Subtitle: 'เลือกเรียนเฉพาะหัวข้อที่ต้องการเสริมได้ตามเป้าหมาย ทั้งเมคอัพ แนะนำตัว มายเซ็ต บุคลิกภาพ ตอบคำถาม ข้อสอบ/Role Play จิตวิทยาผู้โดยสาร เรซูเม่/รูปถ่าย และ Mock Interview',
+          viewCardsBtn: 'มุมมองการ์ด (Cards)',
+          viewTableBtn: 'มุมมองตาราง (Table)',
+          tableCaption: 'ตารางสรุปคลาสเรียนแยกหัวข้อ (ลำดับ 1–10)',
+          thOrder: 'ลำดับ',
+          thName: 'ชื่อคลาส',
+          thDuration: 'ระยะเวลา',
+          thPrice: 'ราคา',
+          thSuitable: 'เหมาะกับใคร',
+          thAction: 'เลือกคลาส',
+          suitablePrefix: 'เหมาะกับ: ',
+          selectClassBtn: 'เลือกคลาสนี้',
+          selectClassShort: 'เลือกคลาส',
+          part2Tag: 'Cabin Crew Coaching • Part 2: Private 1-on-1 Coaching (3 แพ็กเกจ)',
+          part2Title: 'แพ็กเกจเรียนตัวต่อตัว',
+          part2Subtitle: 'โค้ชชิ่งส่วนตัวแบบตัวต่อตัว วางกลยุทธ์และฝึกซ้อมเฉพาะบุคคล กดดูรายละเอียดหรือเลือกแพ็กเกจลงฟอร์มจองได้ทันที',
+          contentLabel: 'เนื้อหา:',
+          suitableLabel: 'เหมาะกับใคร:',
+          detailBtn: 'ดูรายละเอียด',
+          selectPkgBtn: 'เลือกแพ็กเกจนี้',
+          part3Tag: 'Cabin Crew Coaching • Part 3: Small Group Coaching',
+          part3Title: 'แพ็กเกจกลุ่มย่อย (3–4 คน)',
+          part3Meta: '3–4 คน • 10 ชม. • 13,900 บาท ต่อท่าน',
+          part3Content: 'ครอบคลุมตั้งแต่การแต่งหน้า แนะนำตัว วางบุคลิก ตอบคำถาม จิตวิทยาการรับมือคน ตรวจเรซูเม่ และ Mock Interview',
+          part3Suitable: 'ผู้ที่มองหาคอร์สเนื้อหาครบถ้วนในกลุ่มขนาดเล็ก ได้ฝึกซ้อมบรรยากาศการทำงานเป็นทีม (Group Discussion) ร่วมกับเพื่อนร่วมคลาสจริง และเรียนรู้จุดแข็ง-จุดอ่อนจากเพื่อนไปพร้อมกัน',
+          part3SelectBtn: 'เลือกกลุ่มย่อย',
+          intelTag: 'Crew Intel & Knowledge Hub',
+          intelTitle: 'คลังข้อมูลติดปีก & เช็กลิสต์เตรียมตัว',
+          intelSubtitle: 'อ่านลำดับขั้นวันคัดเลือก มาตรฐานกรูมมิ่ง การตอบคำถามภาษาอังกฤษและทั่วไป ภาพรวมชีวิตลูกเรือ และเช็กความพร้อมก่อนวันลงสนามจริง',
+          tabTimeline: '1. Assessment Day Timeline',
+          tabGrooming: '2. Grooming & Skin/Hair Standards',
+          tabQa: '3. Aviation & General English Q&A',
+          tabDuty: '4. Flight Duty & Lifestyle Reality Check',
+          checklistEyebrow: 'Pre-Wing Readiness',
+          checklistTitle: 'เช็กลิสต์เตรียมตัวก่อนวันสัมภาษณ์',
+          bookingTag: 'Booking & Boarding Pass',
+          bookingTitle: 'จองคิวโค้ชชิ่ง & ติดต่อร่วมงาน',
+          bookingSubtitle: 'เลือกหมวดบริการ วิชาหรือแพ็กเกจ วันเวลา และรับบัตรยืนยัน Boarding Pass ได้ทันที',
+          labelCategory: 'หมวดบริการ / การโค้ชชิ่ง *',
+          optCatMindset: 'Mindset Coaching (ปรับมายเซ็ต & ควบคุมอารมณ์)',
+          optCatEnglish: 'English Coaching (ติวสอนภาษาอังกฤษ)',
+          optCatGeneral: 'General / Non-Aviation Coaching (โค้ชชิ่งสายงานทั่วไป)',
+          optCatCabin: 'Cabin Crew Coaching (โค้ชชิ่งแอร์โฮสเตส)',
+          optCatCollab: 'Brand / Content Collaboration (ติดต่อแบรนด์ / คอนเทนต์)',
+          labelProgram: 'โปรแกรม / วิชา / แพ็กเกจที่เลือก',
+          placeholderProgram: 'กดเลือกจากรายการด้านบน หรือพิมพ์ชื่อโปรแกรม/วิชา/แพ็กเกจที่สนใจ',
+          labelName: 'ชื่อ - นามสกุล *',
+          placeholderName: 'กรอกชื่อ-นามสกุลของคุณ',
+          labelContact: 'LINE ID / WhatsApp / เบอร์โทร / อีเมล *',
+          placeholderContact: 'เช่น @lineid, WhatsApp หรือ 08x-xxx-xxxx',
+          labelDate: 'วันที่ต้องการนัดหมาย *',
+          labelTime: 'ช่วงเวลาที่สะดวก',
+          optTimeMorning: 'ช่วงเช้า (10:00 - 12:00)',
+          optTimeAfternoon: 'ช่วงบ่าย (13:00 - 16:00)',
+          optTimeEvening: 'ช่วงเย็น (16:30 - 19:00)',
+          optTimeFlexible: 'ยืดหยุ่นตามตารางโค้ช',
+          labelNote: 'เป้าหมายหรือรายละเอียดเพิ่มเติม',
+          placeholderNote: 'ระบุเป้าหมาย โจทย์ที่อยากให้โค้ชช่วย หรือรายละเอียดการร่วมงาน',
+          submitBookingBtn: 'ยืนยันการจองคิว (Issue Boarding Pass)',
+          errName: 'กรุณากรอกชื่อ - นามสกุลก่อนยืนยันการจองคิวค่ะ',
+          errContact: 'กรุณากรอก LINE ID, WhatsApp, เบอร์โทร หรืออีเมลสำหรับติดต่อกลับค่ะ',
+          errDate: 'กรุณาเลือกวันที่ต้องการนัดหมายค่ะ',
+          defaultProgramNote: 'ปรึกษา / ให้โค้ชช่วยแนะนำโปรแกรม',
+          bpLabelName: 'ผู้จองคิว (Passenger)',
+          bpLabelContact: 'ช่องทางติดต่อ (Contact)',
+          bpLabelCategory: 'หมวดบริการ (Category)',
+          bpLabelProgram: 'โปรแกรม / วิชา / แพ็กเกจ (Selected Program)',
+          bpLabelDatetime: 'วันที่ & ช่วงเวลา (Date & Time)',
+          bpLabelNote: 'หมายเหตุ (Notes)',
+          bpFooterNote: 'ทีมงาน Sky Smile Slay Studio ได้รับข้อมูลเรียบร้อยแล้วและจะติดต่อกลับเพื่อยืนยันรายละเอียดค่ะ',
+          bpNewBookingBtn: 'จองคิวเพิ่มเติม',
+          footerTagline: 'Mindset • English • General & Cabin Crew Coaching',
+          footerBook: 'จองคิว',
+          modalCloseBtn: 'ปิดหน้าต่าง',
+          modalBookBtn: 'เลือกโปรแกรมนี้',
+          alacarte: [
+            {
+              order: 1,
+              name: 'เทคนิคแต่งหน้าสมัครแอร์ (Grooming & Makeup)',
+              duration: '1.5 ชม.',
+              price: '3,500 บาท',
+              suitableFor: 'คนที่แต่งหน้าไม่เป็น หรือแต่งแล้วหน้าดรอป ไม่เป๊ะตามสเปกสายการบินตะวันออกกลาง อยากได้ลุคสวยแพง ติดทน และขับออร่าตั้งแต่ด่านแรก'
+            },
+            {
+              order: 2,
+              name: 'แนะนำตัวให้จับใจกรรมการ (Introduction)',
+              duration: '1.5 ชม.',
+              price: '4,500 บาท',
+              suitableFor: 'คนที่พูดแนะนำตัวแบบท่องจำ ดูเกร็ง หรือไม่รู้จะพรีเซนต์จุดเด่นตัวเองอย่างไรให้กรรมการสะดุดตาและจำได้ภายใน 30 วินาทีแรก'
+            },
+            {
+              order: 3,
+              name: 'ปรับมายเซ็ต & จิตวิทยากรรมการ (Winning Mindset)',
+              duration: '1.5 ชม.',
+              price: '5,000 บาท',
+              suitableFor: 'คนที่เคยตกสัมภาษณ์ซ้ำๆ จนเสียความมั่นใจ หรือไม่เข้าใจว่ากรรมการสายแขกกำลังมองหาคนบุคลิกแบบไหนซ่อนอยู่หลังคำถาม'
+            },
+            {
+              order: 4,
+              name: 'เทคนิควางบุคลิก & จริตลูกเรือ (Posture & Presence)',
+              duration: '2 ชม.',
+              price: '5,500 บาท',
+              suitableFor: 'คนที่เดินหลังค่อม ยิ้มแข็ง วางมือไม่ถูก หรือดูประหม่าเวลาถูกจ้องมอง อยากอัปเกรดท่วงท่าให้นิ่ง สง่า และมีจริตแบบลูกเรือมืออาชีพ'
+            },
+            {
+              order: 5,
+              name: 'เรียนการตอบคำถามสัมภาษณ์ (Q&A Techniques)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'คนที่คิดคำตอบไม่ทัน ตอบไม่ตรงประเด็น หรือเจอคำถามวัดทัศนคติแล้วไปไม่เป็น อยากได้โครงสร้างการตอบที่ฉลาด จริงใจ และมีไหวพริบ'
+            },
+            {
+              order: 6,
+              name: 'ตะลุยข้อสอบ & Role Play (Exam & Group Discussion)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'คนที่กังวลรอบ Group Discussion กลัวโดนเพื่อนแย่งซีน หรือกลัวเงียบจนกรรมการมองไม่เห็น อยากรู้เทคนิคเป็นทีมเพลเยอร์ที่โดดเด่นอย่างมีมารยาท'
+            },
+            {
+              order: 7,
+              name: 'จิตวิทยาผู้โดยสาร & การรับมือคนแต่ละรูปแบบ (Passenger Psychology & Service)',
+              duration: '2 ชม.',
+              price: '5,900 บาท',
+              suitableFor: 'คนที่ไม่มีพื้นฐานงานบริการ หรือรับมือกับคนอารมณ์ร้อน/คนเรื่องมากไม่เก่ง อยากรู้วิธีอ่านใจคนและสื่อสารเชิงบวกให้ผ่านฉลุยทั้งตอนสอบและทำงานจริง'
+            },
+            {
+              order: 8,
+              name: 'ทำเรซูเม่ขั้นเทพ & คัดเลือกรูปติดปีก (Resume & Photo Masterclass)',
+              duration: '1.5 ชม.',
+              price: '3,900 บาท',
+              suitableFor: 'คนที่ส่งใบสมัครไปกี่ครั้งก็เงียบหาย อยากปั้นเรซูเม่ให้ผ่านระบบคัดกรอง และเลือกรูปถ่ายที่ดึงเสน่ห์ออกมาให้กรรมการกดเรียกสัมภาษณ์ตั้งแต่รอบแรก'
+            },
+            {
+              order: 9,
+              name: 'Emotional Mastery & Winning Attitude',
+              duration: '2 ชม.',
+              price: '6,900 บาท',
+              suitableFor: 'คนที่ตื่นเต้นง่าย กดดันตัวเองสูง เวลาเจอกรรมการหน้านิ่งหรือโดนจี้คำถามแล้วสติหลุด อยากฝึกคุมอารมณ์ให้นิ่งและเปลี่ยนความกดดันให้เป็นเสน่ห์'
+            },
+            {
+              order: 10,
+              name: 'จำลองสัมภาษณ์รอบไฟนอล & Feedback (Final Round Mock Interview)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'คนที่มีวันสัมภาษณ์จริงรออยู่ตรงหน้า อยากซ้อมลงสนามจริงแบบ 100% พร้อมรับคอมเมนต์เจาะลึกรายจุดเพื่อปิดจุดอ่อนก่อนเข้าห้องเชือด'
+            }
+          ],
+          privatePackages: [
+            {
+              id: 'first-impression',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'First Impression',
+              meta: '4 ชม. • 11,900 บาท',
+              content: 'แนะนำตัวจับใจกรรมการ + เทคนิคแต่งหน้าสมัครแอร์ + เทคนิควางบุคลิก',
+              suitableFor: 'มือใหม่เริ่มต้นจากศูนย์ หรือคนที่มักตกตั้งแต่รอบ Pre-screen / Arm Reach อยากปั้นภาพลักษณ์ภายนอกและออร่าให้กรรมการสะดุดตาตั้งแต่ก้าวแรกที่เดินเข้าห้อง',
+              featured: false
+            },
+            {
+              id: 'final-call-pro',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'Final Call Pro',
+              meta: '6 ชม. • 15,900 บาท',
+              content: 'เรียนการตอบคำถาม + ตะลุยข้อสอบ & Role Play + ปรับมายเซ็ต & จิตวิทยากรรมการ',
+              suitableFor: 'คนที่บุคลิกภาพดีอยู่แล้ว แต่มักไปตายรอบตอบคำถาม รอบกลุ่ม หรือรอบไฟนอล อยากติดอาวุธทางความคิด ไหวพริบ และการสื่อสารให้ชนะใจกรรมการ',
+              featured: false
+            },
+            {
+              id: 'full-wings-vip',
+              tag: 'Private 1-on-1',
+              badge: 'Full Wings VIP',
+              title: 'Full Wings VIP',
+              meta: '12 ชม. • 26,900 บาท',
+              content: 'ครบทุกทักษะหลัก + คลาสจิตวิทยาผู้โดยสาร + คลาสทำเรซูเม่ & รูปถ่าย + คลาส Emotional Mastery + Mock Interview รอบไฟนอล + ดูแลผ่านแชทส่วนตัวจนถึงวันสัมภาษณ์',
+              suitableFor: 'คนที่ตั้งเป้าหมายชัดเจนว่าปีนี้ต้องติดปีกให้ได้ อยากให้โค้ชประกบดูแลแบบใกล้ชิดทุกขั้นตอนตั้งแต่ทำเรซูเม่จนถึงวันสัมภาษณ์รอบสุดท้าย',
+              featured: true
+            }
+          ],
+          intelTabs: {
+            timeline: {
+              heading: 'Assessment Day Timeline — ลำดับขั้นวันคัดเลือก',
+              intro: 'วางจังหวะและเตรียมตัวให้พร้อมในแต่ละด่านเพื่อลดความตื่นเต้นและสื่อสารได้อย่างมั่นใจ',
+              cards: [
+                { title: '1. เช็กอิน ตรวจเอกสาร & Arm Reach', body: 'เตรียมเรซูเม่ รูปถ่าย และเอกสารให้ครบ ยิ้มรับตั้งแต่ก้าวแรก และทดลองเอื้อมแตะระยะมาตรฐานด้วยท่าทางที่สง่างาม' },
+                { title: '2. แนะนำตัว & คัดกรองบุคลิกภาพแรกพบ', body: 'สรุปตัวตนและจุดเด่นให้ชัดเจนกระชับ ใช้น้ำเสียงอบอุ่น มั่นใจ และสบตาอย่างเป็นมิตร' },
+                { title: '3. Group Discussion, ข้อสอบ & Role Play', body: 'มีส่วนร่วมอย่างสร้างสรรค์ ฟังเพื่อนร่วมทีม และแก้สถานการณ์จำลองด้านการบริการด้วยเหตุผลและความสุภาพ' },
+                { title: '4. Final Interview & ขั้นตอนถัดไป', body: 'ตอบคำถามทัศนคติ ความยืดหยุ่น และเตรียมความพร้อมด้านเอกสาร/สุขภาพตามแนวทางของสายการบิน' }
+              ]
+            },
+            grooming: {
+              heading: 'Grooming & Skin/Hair Standards — มาตรฐานความเรียบร้อย & การดูแลผิว/ผม',
+              intro: 'ความสะอาดตา ความชุ่มชื้น และความเรียบร้อยช่วยให้ภาพลักษณ์ดูสดใสและติดทนตลอดวัน',
+              cards: [
+                { title: 'การดูแลผิว & เมคอัพติดทน', body: 'เตรียมผิวให้ชุ่มชื้นก่อนแต่งหน้า ใช้รองพื้น/คอนซีลเลอร์ที่กลมกลืนและติดทน ปัดแก้มและเลือกลิปสติกที่ขับใบหน้าให้ดูสดใส' },
+                { title: 'ทรงผมเกล้า & การเก็บรายละเอียด', body: 'เกล้าผมหรือรวบตึงให้เรียบร้อย เก็บลูกผมและไรผมด้วยเจลหรือสเปรย์และกิ๊บสีกลมกลืนกับสีผม' },
+                { title: 'ท่วงท่า การยืน เดิน & รอยยิ้ม', body: 'ยืนหลังตรง วางไหล่ผ่อนคลาย เดินมั่นคง และยิ้มอย่างเป็นธรรมชาติเพื่อสร้างความรู้สึกอบอุ่นและน่าเชื่อถือ' }
+              ]
+            },
+            qa: {
+              heading: 'Aviation & General English Q&A — แนวทางการตอบคำถามสัมภาษณ์และภาษาอังกฤษ',
+              intro: 'ตอบอย่างมีโครงสร้าง ชัดเจน และเชื่อมโยงกับประสบการณ์จริงทั้งในสายการบินและสายงานทั่วไป',
+              cards: [
+                { title: 'Why This Role / Airline & Strengths', body: 'เล่าแรงจูงใจและจุดแข็ง 1–2 ข้อ พร้อมยกตัวอย่างสั้นๆ ที่สะท้อนความตั้งใจเรียนรู้และการทำงานร่วมกับผู้อื่น' },
+                { title: 'Handling Difficult Situations & Feedback', body: 'แสดงความนิ่ง รับฟังอย่างตั้งใจ ยอมรับข้อผิดพลาดหรือคำติชมด้วยทัศนคติเปิดกว้าง และบอกวิธีแก้ปัญหาอย่างเป็นขั้นตอน' },
+                { title: 'Natural English Delivery', body: 'เน้นความชัดเจนและน้ำเสียงที่เป็นธรรมชาติมากกว่าพูดเร็วหรือท่องจำคำศัพท์ยากจนฟังดูเกร็ง' }
+              ]
+            },
+            duty: {
+              heading: 'Flight Duty & Lifestyle Reality Check — ภาพรวมชีวิตการทำงานจริง',
+              intro: 'เข้าใจจังหวะการทำงานและดูแลตัวเองให้สมดุลทั้งบนฟ้าและการใช้ชีวิตประจำวัน',
+              cards: [
+                { title: 'ตารางบิน & การปรับเวลา (Time Zones)', body: 'การทำงานมีทั้งไฟลท์เช้าตรู่ ไฟลท์ดึก และไฟลท์ข้ามโซนเวลา ต้องมีวินัยในการวางแผนการนอนและพักผ่อน' },
+                { title: 'อากาศแห้ง & การดูแลสุขภาพ', body: 'บนเครื่องบินและในห้องแอร์อากาศค่อนข้างแห้ง ควรดื่มน้ำ บำรุงผิว/ริมฝีปาก และยืดเหยียดร่างกายสม่ำเสมอ' },
+                { title: 'ความยืดหยุ่น & การทำงานเป็นทีม', body: 'ทำงานร่วมกับผู้คนหลากหลายวัฒนธรรม ใช้การสื่อสารที่ชัดเจน สุภาพ และยึดความปลอดภัยเป็นหัวใจสำคัญ' }
+              ]
+            }
+          },
+          checklistItems: [
+            'ตรวจความเรียบร้อยของเรซูเม่ รูปถ่าย และเอกสารสำคัญให้ครบถ้วน',
+            'ซ้อมแนะนำตัวและคำตอบสำคัญทั้งภาษาไทยและภาษาอังกฤษให้กระชับและเป็นธรรมชาติ',
+            'ทดลองแต่งหน้าติดทน เกล้าผมให้เรียบร้อย และเช็กความสบายของชุดและรองเท้า',
+            'ทำ 60-Second Mindset Reset และทบทวนแนวทาง Role Play / Group Discussion',
+            'พักผ่อนให้เพียงพอและวางแผนเวลาเดินทางเผื่อล่วงหน้าก่อนถึงเวลานัดหมาย'
+          ]
+        },
+
+        lo: {
+          htmlLang: 'lo',
+          pageTitle: 'Sky Smile Slay Studio — ມາຍເຊັດ ພາສາອັງກິດ ໂຄ້ດຊິ່ງທົ່ວໄປ & ພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ',
+          brandSubtitle: 'Mindset • English • General & Cabin Crew Coaching',
+          navMindset: 'ມາຍເຊັດ',
+          navEnglish: 'ຕິວພາສາອັງກິດ',
+          navGeneral: 'ໂຄ້ດຊິ່ງທົ່ວໄປ',
+          navCabinCrew: 'ໂຄ້ດຊິ່ງແອ',
+          navIntel: 'ຄັງຂໍ້ມູນ',
+          navBookCta: 'ຈອງຄິວໂຄ້ດຊິ່ງ',
+          mobileLangLabel: 'ເລືອກພາສາ (Language):',
+          mLinkMindset: 'ປັບມາຍເຊັດ & ຄວບຄຸມອາລົມ (Mindset Reset)',
+          mLinkEnglish: 'ຕິວສອນພາສາອັງກິດ (English Coaching)',
+          mLinkGeneral: 'ໂຄ້ດຊິ່ງສາຍງານທົ່ວໄປ (General / Non-Aviation)',
+          mLinkCabinCrew: 'ໂຄ້ດຊິ່ງພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ (Cabin Crew Coaching)',
+          mLinkIntel: 'ຄັງຂໍ້ມູນ & ລາຍການກວດກຽມຕົວ',
+          mobileBookBtn: 'ຈອງຄິວໂຄ້ດຊິ່ງທັນທີ',
+          heroBadge: 'Mindset Coaching • English Coaching • General & Cabin Crew Studio',
+          heroSubtitle: 'Clarity, Voice & Presence for Every Goal',
+          heroDesc: 'ສະຕູດິໂອໂຄ້ດຊິ່ງທີ່ເລີ່ມຕົ້ນຈາກການປັບມາຍເຊັດ ແລະ ພະລັງໃຈ ເສີມທັກສະພາສາອັງກິດເພື່ອຊີວິດ ການເຮັດວຽກ ການສຳພາດ ແລະ ການເຮັດວຽກເທິງຟ້າ ພ້ອມໂຄ້ດຊິ່ງສຳລັບສາຍງານທົ່ວໄປ ແລະ ສາຍການບິນ',
+          heroPrimaryCta: 'ເລີ່ມປັບມາຍເຊັດ & ເບິ່ງຄອສ',
+          heroSecondaryCta: 'ຈອງຄິວໂຄ້ດຊິ່ງ',
+          heroCardEyebrow: 'All-In Coaching Studio',
+          heroCardTitle: '4 Coaching Pathways',
+          heroCardPill: 'Mindset • EN • General • Crew',
+          heroBullet1: 'Mindset & Emotional Reset — ຜ່ອນຄາຍຄວາມກົດດັນ ສ້າງຄວາມໝັ້ນໃຈ ແລະ ເບິ່ງມຸມໃໝ່ໄດ້ຈິງ',
+          heroBullet2: 'English Coaching — ສື່ສານຄ່ອງ ຕອບຄຳຖາມສຳພາດ ນຳສະເໜີ ແລະ ໃຊ້ພາສາອັງກິດໃນຊີວິດຈິງ',
+          heroBullet3: 'General & Cabin Crew Coaching — ສ້າງແບຣນສ່ວນຕົວ ເວົ້າຕໍ່ໜ້າຄົນ ປ່ຽນສາຍງານ ແລະ ໂຄ້ດຊິ່ງພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ',
+          pillar1Badge: 'Inner Strength',
+          pillar1Title: 'ປັບມາຍເຊັດ & ຄວາມຊັດເຈນໃນເປົ້າໝາຍ',
+          pillar1Desc: 'ຈັດລະບຽບຄວາມຄິດ ຫຼຸດຄວາມກັງວົນ ແລະ ຄວາມກົດດັນຕົວເອງ ບໍ່ວ່າຈະກຽມປ່ຽນສາຍງານ ສອບສຳພາດ ຫຼື ວາງທິດທາງຊີວິດໃໝ່',
+          pillar2Badge: 'Confident English',
+          pillar2Title: 'ຕິວພາສາອັງກິດເພື່ອການສື່ສານຈິງ',
+          pillar2Desc: 'ຝຶກເວົ້າພາສາອັງກິດຢ່າງເປັນທຳມະຊາດ ຕອບຄຳຖາມສຳພາດ ນຳສະເໜີວຽກ ສື່ສານກັບຕ່າງປະເທດ ແລະ ກຽມພ້ອມສຳລັບສາຍການບິນ ຫຼື ສາຍງານສາກົນ',
+          pillar3Badge: 'Poise & Craft',
+          pillar3Title: 'ບຸກຄະລິກກະພາບ ພອດໂຟລິໂອ & ເສັ້ນທາງຕິດປີກ',
+          pillar3Desc: 'ຕໍ່ຍອດສູ່ບຸກຄະລິກກະພາບໜ້າກ້ອງ ການເວົ້າຕໍ່ໜ້າຜູ້ຄົນ ການສ້າງຕົວຕົນ ແລະ ໂຄ້ດຊິ່ງພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນແບບເຈາະເລິກທັງແຍກວິຊາ ຕົວຕໍ່ຕົວ ແລະ ກຸ່ມຍ່ອຍ',
+          mindsetTag: 'Mindset & Emotional Mastery',
+          mindsetTitle: 'ປັບມາຍເຊັດ & ຄວບຄຸມອາລົມ',
+          mindsetSubtitle: 'ເລີ່ມຕົ້ນຈາກພາຍໃນໃຫ້ໝັ້ນຄົງ ບໍ່ວ່າຈະເຈີຄວາມກົດດັນ ປ່ຽນເສັ້ນທາງຊີວິດ ຫຼື ກຽມລົງສະໜາມສຳຄັນ ກໍຮັບມືໄດ້ຢ່າງສະຫງົບ ແລະ ມີພະລັງ',
+          mindsetPillars: [
+            {
+              title: 'Self-Belief & Calm Under Pressure',
+              desc: 'ປ່ຽນຄວາມກັງວົນ ແລະ ຄວາມສົງໄສໃນໃຈໃຫ້ເປັນຄວາມໝັ້ນຄົງ ຕັ້ງສະຕິ ແລະ ຄວບຄຸມອາລົມໄດ້ດີຂຶ້ນເມື່ອເຈີສະຖານະການຕຶງຄຽດ'
+            },
+            {
+              title: 'Reframing Setbacks & Doubt',
+              desc: 'ເບິ່ງຄວາມຜິດຫວັງ ຫຼື ການຖືກປະຕິເສດໃຫ້ເປັນຂໍ້ມູນເພື່ອປັບກົນລະຍຸດ ບໍ່ຈົມຢູ່ກັບຄວາມທໍ້ແທ້ ແລະ ກັບມາລົງມືເຮັດໄດ້ຢ່າງຕໍ່ເນື່ອງ'
+            },
+            {
+              title: 'Clarity, Boundaries & Purpose',
+              desc: 'ຈັດລຳດັບຄວາມສຳຄັນ ຕັ້ງຂອບເຂດດູແລພະລັງງານຕົວເອງ ແລະ ກຳນົດເປົ້າໝາຍທີ່ສອດຄ່ອງກັບຕົວຕົນ ແລະ ຊີວິດຂອງທ່ານ'
+            }
+          ],
+          mindsetRateSummary: 'ເລດໂຄ້ດຊິ່ງປັບມາຍເຊັດ (1-on-1): ລາຍຄັ້ງ 1.5 ຊມ. 4,500 ບາດ • ແພັກ 3 ຄັ້ງ (4.5 ຊມ.) 11,900 ບາດ',
+          mindsetSessionOption: 'Mindset & Emotional Reset Session (1-on-1 • 1.5 ຊມ. — 4,500 ບາດ)',
+          mindsetBundleOption: 'Mindset Reset Bundle 3 Sessions (1-on-1 • 4.5 ຊມ. — 11,900 ບາດ)',
+          resetEyebrow: 'Interactive Tool',
+          resetTitle: '60-Second Mindset Reset',
+          resetDesc: 'ເລືອກສະຖານະການທີ່ທ່ານກຳລັງປະເຊີນຢູ່ຕອນນີ້ ເພື່ອປ່ຽນມຸມມອງ ແລະ ຕັ້ງສະຕິໃໝ່ພາຍໃນ 60 ວິນາທີ ພ້ອມເລືອກເລດໂຄ້ດຊິ່ງປັບມາຍເຊັດທີ່ເໝາະກັບທ່ານ',
+          reframeTimerLabel: '60s Reframe',
+          reframeActionLabel: 'ບາດກ້າວນ້ອຍໆທີ່ເຮັດໄດ້ທັນທີ (Next Action):',
+          mindsetBookBtn: 'ຈອງຄິວໂຄ້ດຊິ່ງປັບມາຍເຊັດ',
+          mindsetTriggers: [
+            {
+              id: 'overwhelmed',
+              label: 'ກົດດັນ & ຄິດຫຼາຍເກີນໄປ',
+              badge: 'Overwhelmed / Overthinking',
+              headline: 'ທ່ານບໍ່ຈຳເປັນຕ້ອງແກ້ທຸກຢ່າງໃຫ້ສຳເລັດໃນນາທີດຽວ',
+              body: 'ສະໝອງມັກຂະຫຍາຍບັນຫາໃຫ້ໃຫຍ່ຂຶ້ນເວລາເຮົາເມື່ອຍ ຫຼື ຮີບຮ້ອນ ລອງແຍກສິ່ງທີ່ຄວບຄຸມໄດ້ອອກຈາກສິ່ງທີ່ຄວບຄຸມບໍ່ໄດ້ ແລ້ວໂຟກັສພຽງບາດກ້າວດຽວຕໍ່ໜ້າ',
+              action: 'ຫາຍໃຈເຂົ້າເລິກ 4 ວິນາທີ ກັ້ນ 2 ວິນາທີ ຜ່ອນລົມຫາຍໃຈອອກ 6 ວິນາທີ 3 ຮອບ ແລ້ວຂຽນສິ່ງສຳຄັນທີ່ສຸດພຽງ 1 ຂໍ້ທີ່ຈະເຮັດໃນມື້ນີ້'
+            },
+            {
+              id: 'rejection',
+              label: 'ທໍ້ຫຼັງຖືກປະຕິເສດ ຫຼື ຕົກສຳພາດ',
+              badge: 'After Rejection / Setback',
+              headline: 'ຜົນລັບຄັ້ງໜຶ່ງບໍ່ໄດ້ກຳນົດຄຸນຄ່າທັງໝົດຂອງທ່ານ',
+              body: 'ການປະຕິເສດບອກພຽງວ່າຈັງຫວະ ຫຼື ຄວາມຕ້ອງການໃນເວລານັ້ນຍັງບໍ່ກົງກັນ ບໍ່ໄດ້ແປວ່າທ່ານບໍ່ມີຄວາມສາມາດ ທຸກຄັ້ງທີ່ລອງໃໝ່ ທ່ານມີປະສົບການເພີ່ມຂຶ້ນສະເໝີ',
+              action: 'ຈົດຈຸດທີ່ໄດ້ຮຽນຮູ້ 1 ຂໍ້ ແລະ ຈຸດທີ່ຢາກປັບ 1 ຂໍ້ ຈາກນັ້ນພັກໃຈໃຫ້ພຽງພໍກ່ອນວາງແຜນບາດກ້າວຕໍ່ໄປ'
+            },
+            {
+              id: 'stuck',
+              label: 'ສັບສົນທິດທາງຊີວິດ ຫຼື ປ່ຽນສາຍງານ',
+              badge: 'Career / Life Crossroads',
+              headline: 'ການປ່ຽນທິດທາງຄືການເຕີບໂຕ ບໍ່ແມ່ນການເລີ່ມຕົ້ນໃໝ່ຈາກສູນ',
+              body: 'ທັກສະການສື່ສານ ການແກ້ບັນຫາ ແລະ ປະສົບການຊີວິດທີ່ທ່ານສະສົມມາທັງໝົດສາມາດຕໍ່ຍອດໄດ້ສະເໝີ ບໍ່ຈຳເປັນຕ້ອງມີຄຳຕອບຄົບທຸກຂໍ້ກ່ອນເລີ່ມບາດກ້າວທຳອິດ',
+              action: 'ຂຽນ 3 ສິ່ງທີ່ທ່ານເຮັດໄດ້ດີ ແລະ 2 ສິ່ງທີ່ຢາກລອງຮຽນຮູ້ເພີ່ມເຕີມໃນເດືອນນີ້'
+            },
+            {
+              id: 'stage-fear',
+              label: 'ປະໝ່າກ່ອນເວົ້າ ຫຼື ເຂົ້າຫ້ອງສຳພາດ',
+              badge: 'Before Speaking / Interview',
+              headline: 'ຄວາມຕື່ນເຕັ້ນຄືພະລັງງານທີ່ບອກວ່າທ່ານໃສ່ໃຈ',
+              body: 'ແທນທີ່ຈະຕໍ່ຕ້ານຄວາມຕື່ນເຕັ້ນ ໃຫ້ປ່ຽນເປັນການກຽມຕົວໃຫ້ພ້ອມ ແລະ ສື່ສານດ້ວຍຄວາມຈິງໃຈ ຜູ້ຟັງບໍ່ໄດ້ຄາດຫວັງຄວາມສົມບູນແບບ ແຕ່ເຊື່ອມໂຍງກັບຄວາມຕັ້ງໃຈຈິງ',
+              action: 'ຢືດບ່າ ວາງຕີນໃຫ້ໝັ້ນຄົງ ແລະ ຊ້ອມເວົ້າປະໂຫຍກເປີດ 2 ປະໂຫຍກທຳອິດດ້ວຍນ້ຳສຽງຊ້າລົງ ແລະ ຊັດເຈນຂຶ້ນ'
+            }
+          ],
+          englishTag: 'English Coaching Studio',
+          englishTitle: 'ຕິວສອນພາສາອັງກິດເພື່ອຊີວິດ ການເຮັດວຽກ & ສຳພາດ',
+          englishSubtitle: 'ພັດທະນາທັກສະພາສາອັງກິດແບບເນັ້ນໃຊ້ງານຈິງ ທັງການສົນທະນາປະຈຳວັນ ການຕອບຄຳຖາມສຳພາດ ການນຳສະເໜີ ແລະ ພາສາອັງກິດສຳລັບສາຍງານ ຫຼື ສາຍການບິນ',
+          englishCourses: [
+            {
+              badge: 'English Coaching',
+              title: 'Conversational & Everyday English',
+              meta: '1.5 ຊມ. • 3,500 ບາດ • ຕິວສົນທະນາພາສາອັງກິດໃນຊີວິດຈິງ',
+              priceLabel: '3,500 ບາດ',
+              durationLabel: '1.5 ຊມ.',
+              content: 'ຝຶກຟັງ-ເວົ້າໂຕ້ຕອບຢ່າງໝັ້ນໃຈໃນສະຖານະການປະຈຳວັນ ການເດີນທາງ ການໃຊ້ຊີວິດຕ່າງປະເທດ ແລະ ການສື່ສານກັບຕ່າງປະເທດໂດຍບໍ່ຢ້ານຜິດໄວຍາກອນ',
+              suitableFor: 'ຜູ້ທີ່ເຂົ້າໃຈພາສາອັງກິດໄດ້ແດ່ ແຕ່ບໍ່ກ້າເວົ້າ ເຂີນອາຍ ຫຼື ມັກຢຸດຄິດດົນເວລາຕ້ອງໂຕ້ຕອບແບບຕົວຕໍ່ຕົວ',
+              programLabel: 'English Coaching: Conversational & Everyday English (1.5 ຊມ. • 3,500 ບາດ)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'English Interview & Q&A Coaching',
+              meta: '2 ຊມ. • 5,500 ບາດ • ຕິວພາສາອັງກິດເພື່ອການສຳພາດວຽກ & ສາຍການບິນ',
+              priceLabel: '5,500 ບາດ',
+              durationLabel: '2 ຊມ.',
+              content: 'ສ້າງໂຄງສ້າງຄຳຕອບພາສາອັງກິດໃຫ້ໜ້າສົນໃຈ ເປັນທຳມະຊາດ ແລະ ກົງປະເດັນ ຄອບຄຸມການແນະນຳຕົວ ຄຳຖາມວັດທັດສະນະຄະຕິ ສະຖານະການແກ້ບັນຫາ ແລະ Role Play',
+              suitableFor: 'ຜູ້ທີ່ກຽມສຳພາດວຽກບໍລິສັດຕ່າງປະເທດ ອົງກອນສາກົນ ຫຼື ສາຍການບິນ ທີ່ຕ້ອງການຮຽບຮຽງຄຳຕອບພາສາອັງກິດໃຫ້ສະຫຼາດ ແລະ ໝັ້ນໃຈ',
+              programLabel: 'English Coaching: English Interview & Q&A Coaching (2 ຊມ. • 5,500 ບາດ)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'Workplace, Presentation & Service English',
+              meta: '2 ຊມ. • 5,900 ບາດ • ພາສາອັງກິດເພື່ອການເຮັດວຽກ ການນຳສະເໜີ & ການບໍລິການ',
+              priceLabel: '5,900 ບາດ',
+              durationLabel: '2 ຊມ.',
+              content: 'ຝຶກພາສາອັງກິດສຳລັບການນຳສະເໜີວຽກ ການປະຊຸມ ການຂຽນອີເມວ/ຂໍ້ຄວາມຢ່າງສຸພາບ ແລະ ການສື່ສານບໍລິການລູກຄ້າ ຫຼື ຜູ້ໂດຍສານຢ່າງນຸ່ມນວນ',
+              suitableFor: 'ພະນັກງານ ຜູ້ປະກອບການ ຟຣີແລນ ຫຼື ຜູ້ທີ່ຕ້ອງໃຊ້ພາສາອັງກິດໃນການເຮັດວຽກ ແລະ ການບໍລິການເປັນປະຈຳ',
+              programLabel: 'English Coaching: Workplace, Presentation & Service English (2 ຊມ. • 5,900 ບາດ)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'ໂຄ້ດຊິ່ງສາຍງານທົ່ວໄປ & ການພັດທະນາຕົວເອງ',
+          generalSubtitle: 'ສຳລັບຜູ້ທີ່ບໍ່ໄດ້ສະໝັກພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ ແຕ່ຢາກຍົກລະດັບຕົວຕົນ ຄວາມໝັ້ນໃຈ ການເວົ້າໜ້າກ້ອງ ຫຼື ຕໍ່ໜ້າຜູ້ຄົນ ແລະ ການວາງທິດທາງຊີວິດ ຫຼື ອາຊີບ',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: '2 ຊມ. • 6,200 ບາດ • ສ້າງພາບລັກສ່ວນຕົວ & ການເວົ້າໜ້າກ້ອງ',
+              priceLabel: '6,200 ບາດ',
+              durationLabel: '2 ຊມ.',
+              content: 'ອອກແບບພາບລັກທີ່ສອດຄ່ອງກັບຕົວຕົນ ແລະ ເປົ້າໝາຍ ຝຶກການສື່ສານໜ້າກ້ອງ ທ່າທາງ ສີໜ້າ ນ້ຳສຽງ ແລະ ການຈັດອົງປະກອບໃຫ້ເບິ່ງໜ້າເຊື່ອຖື ແລະ ເປັນທຳມະຊາດ',
+              suitableFor: 'ຄຣີເອເຕີ ເຈົ້າຂອງແບຣນ ຜູ້ຊ່ຽວຊານ ຫຼື ຄົນທີ່ຢາກເລີ່ມເຮັດຄອນເທັນ ແລະ ສ້າງຕົວຕົນໃນໂລກອອນລາຍຢ່າງໝັ້ນໃຈ',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence (2 ຊມ. • 6,200 ບາດ)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: '2 ຊມ. • 5,800 ບາດ • ເສີມຄວາມໝັ້ນໃຈ ບຸກຄະລິກກະພາບ & ການເວົ້າຕໍ່ໜ້າຜູ້ຄົນ',
+              priceLabel: '5,800 ບາດ',
+              durationLabel: '2 ຊມ.',
+              content: 'ປັບທ່ວງທ່າການຢືນ ການຍ່າງ ການສະບຕາ ແລະ ນ້ຳສຽງໃຫ້ສະຫງ່າງາມ ຝຶກຈັດລຳດັບຄວາມຄິດເວລາເວົ້າໃນກອງປະຊຸມ ນຳສະເໜີ ຫຼື ເວົ້າຕໍ່ໜ້າກຸ່ມຄົນໂດຍບໍ່ປະໝ່າ',
+              suitableFor: 'ຜູ້ທີ່ຕ້ອງນຳສະເໜີໂຄງການ ເວົ້າຕໍ່ໜ້າຜູ້ຄົນ ຫຼື ຢາກມີບຸກຄະລິກກະພາບທີ່ສະຫງ່າ ແລະ ໜ້າຟັງໃນຊີວິດປະຈຳວັນ',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking (2 ຊມ. • 5,800 ບາດ)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: '2 ຊມ. • 6,000 ບາດ • ໂຄ້ດຊິ່ງວາງແຜນປ່ຽນສາຍງານ & ທິດທາງຊີວິດ',
+              priceLabel: '6,000 ບາດ',
+              durationLabel: '2 ຊມ.',
+              content: 'ທົບທວນຈຸດແຂງ ປະສົບການ ແລະ ຄຸນຄ່າທີ່ສຳຄັນກັບທ່ານ ວາງແຜນການຍ້າຍສາຍງານ ການສະໝັກວຽກ ຫຼື ການປັບສົມດຸນຊີວິດ ແລະ ເປົ້າໝາຍໄລຍະຕໍ່ໄປຢ່າງເປັນລະບົບ',
+              suitableFor: 'ຜູ້ທີ່ກຳລັງຊອກຫາການປ່ຽນແປງໃນອາຊີບ ຫຼື ຊີວິດ ຢາກຈັດລະບຽບຄວາມຄິດ ແລະ ມີແຜນປະຕິບັດທີ່ຊັດເຈນ',
+              programLabel: 'General Coaching: Career & Life Transition Coaching (2 ຊມ. • 6,000 ບາດ)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'ໂຄ້ດຊິ່ງສາຍງານທົ່ວໄປ & ການພັດທະນາຕົວເອງ',
+          generalSubtitle: 'ສຳລັບຜູ້ທີ່ບໍ່ໄດ້ສະໝັກພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ ແຕ່ຢາກຍົກລະດັບຕົວຕົນ ຄວາມໝັ້ນໃຈ ການເວົ້າໜ້າກ້ອງ ຫຼື ຕໍ່ໜ້າຜູ້ຄົນ ແລະ ການວາງທິດທາງຊີວິດ ຫຼື ອາຊີບ',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: 'ສ້າງພາບລັກສ່ວນຕົວ & ການເວົ້າໜ້າກ້ອງ',
+              content: 'ອອກແບບພາບລັກທີ່ສອດຄ່ອງກັບຕົວຕົນ ແລະ ເປົ້າໝາຍ ຝຶກການສື່ສານໜ້າກ້ອງ ທ່າທາງ ສີໜ້າ ນ້ຳສຽງ ແລະ ການຈັດອົງປະກອບໃຫ້ເບິ່ງໜ້າເຊື່ອຖື ແລະ ເປັນທຳມະຊາດ',
+              suitableFor: 'ຄຣີເອເຕີ ເຈົ້າຂອງແບຣນ ຜູ້ຊ່ຽວຊານ ຫຼື ຄົນທີ່ຢາກເລີ່ມເຮັດຄອນເທັນ ແລະ ສ້າງຕົວຕົນໃນໂລກອອນລາຍຢ່າງໝັ້ນໃຈ',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: 'ເສີມຄວາມໝັ້ນໃຈ ບຸກຄະລິກກະພາບ & ການເວົ້າຕໍ່ໜ້າຜູ້ຄົນ',
+              content: 'ປັບທ່ວງທ່າການຢືນ ການຍ່າງ ການສະບຕາ ແລະ ນ້ຳສຽງໃຫ້ສະຫງ່າງາມ ຝຶກຈັດລຳດັບຄວາມຄິດເວລາເວົ້າໃນກອງປະຊຸມ ນຳສະເໜີ ຫຼື ເວົ້າຕໍ່ໜ້າກຸ່ມຄົນໂດຍບໍ່ປະໝ່າ',
+              suitableFor: 'ຜູ້ທີ່ຕ້ອງນຳສະເໜີໂຄງການ ເວົ້າຕໍ່ໜ້າຜູ້ຄົນ ຫຼື ຢາກມີບຸກຄະລິກກະພາບທີ່ສະຫງ່າ ແລະ ໜ້າຟັງໃນຊີວິດປະຈຳວັນ',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: 'ໂຄ້ດຊິ່ງວາງແຜນປ່ຽນສາຍງານ & ທິດທາງຊີວິດ',
+              content: 'ທົບທວນຈຸດແຂງ ປະສົບການ ແລະ ຄຸນຄ່າທີ່ສຳຄັນກັບທ່ານ ວາງແຜນການຍ້າຍສາຍງານ ການສະໝັກວຽກ ຫຼື ການປັບສົມດຸນຊີວິດ ແລະ ເປົ້າໝາຍໄລຍະຕໍ່ໄປຢ່າງເປັນລະບົບ',
+              suitableFor: 'ຜູ້ທີ່ກຳລັງຊອກຫາການປ່ຽນແປງໃນອາຊີບ ຫຼື ຊີວິດ ຢາກຈັດລະບຽບຄວາມຄິດ ແລະ ມີແຜນປະຕິບັດທີ່ຊັດເຈນ',
+              programLabel: 'General Coaching: Career & Life Transition Coaching'
+            }
+          ],
+          part1Tag: 'Cabin Crew Coaching • Part 1: A la Carte Menu (10 ວິຊາ)',
+          part1Title: 'ຄາສຮຽນແຍກຫົວຂໍ້ 10 ວິຊາ',
+          part1Subtitle: 'ເລືອກຮຽນສະເພາະຫົວຂໍ້ທີ່ຕ້ອງການເສີມໄດ້ຕາມເປົ້າໝາຍ ທັງແຕ່ງໜ້າ ແນະນຳຕົວ ມາຍເຊັດ ບຸກຄະລິກ ຕອບຄຳຖາມ ຂໍ້ສອບ/Role Play ຈິດຕະວິທະຍາຜູ້ໂດຍສານ ເຣຊູເມ່/ຮູບຖ່າຍ ແລະ Mock Interview',
+          viewCardsBtn: 'ມຸມມອງກາດ (Cards)',
+          viewTableBtn: 'ມຸມມອງຕາຕະລາງ (Table)',
+          tableCaption: 'ຕາຕະລາງສະຫຼຸບຄາສຮຽນແຍກຫົວຂໍ້ (ລຳດັບ 1–10)',
+          thOrder: 'ລຳດັບ',
+          thName: 'ຊື່ຄາສ',
+          thDuration: 'ໄລຍະເວລາ',
+          thPrice: 'ລາຄາ',
+          thSuitable: 'ເໝາະກັບໃຜ',
+          thAction: 'ເລືອກຄາສ',
+          suitablePrefix: 'ເໝາະກັບ: ',
+          selectClassBtn: 'ເລືອກຄາສນີ້',
+          selectClassShort: 'ເລືອກຄາສ',
+          part2Tag: 'Cabin Crew Coaching • Part 2: Private 1-on-1 Coaching (3 ແພັກເກດ)',
+          part2Title: 'ແພັກເກດຮຽນຕົວຕໍ່ຕົວ',
+          part2Subtitle: 'ໂຄ້ດຊິ່ງສ່ວນຕົວແບບຕົວຕໍ່ຕົວ ວາງກົນລະຍຸດ ແລະ ຝຶກຊ້ອມສະເພາະບຸກຄົນ ກົດເບິ່ງລາຍລະອຽດ ຫຼື ເລືອກແພັກເກດລົງຟອມຈອງໄດ້ທັນທີ',
+          contentLabel: 'ເນື້ອຫາ:',
+          suitableLabel: 'ເໝາະກັບໃຜ:',
+          detailBtn: 'ເບິ່ງລາຍລະອຽດ',
+          selectPkgBtn: 'ເລືອກແພັກເກດນີ້',
+          part3Tag: 'Cabin Crew Coaching • Part 3: Small Group Coaching',
+          part3Title: 'ແພັກເກດກຸ່ມຍ່ອຍ (3–4 ຄົນ)',
+          part3Meta: '3–4 ຄົນ • 10 ຊມ. • 13,900 ບາດ ຕໍ່ທ່ານ',
+          part3Content: 'ຄອບຄຸມຕັ້ງແຕ່ການແຕ່ງໜ້າ ແນະນຳຕົວ ວາງບຸກຄະລິກ ຕອບຄຳຖາມ ຈິດຕະວິທະຍາການຮັບມືຄົນ ກວດເຣຊູເມ່ ແລະ Mock Interview',
+          part3Suitable: 'ຜູ້ທີ່ຊອກຫາຄອສເນື້ອຫາຄົບຖ້ວນໃນກຸ່ມຂະໜາດນ້ອຍ ໄດ້ຝຶກຊ້ອມບັນຍາກາດການເຮັດວຽກເປັນທີມ (Group Discussion) ຮ່ວມກັບໝູ່ຮ່ວມຄາສຈິງ ແລະ ຮຽນຮູ້ຈຸດແຂງ-ຈຸດອ່ອນຈາກໝູ່ໄປພ້ອມກັນ',
+          part3SelectBtn: 'ເລືອກກຸ່ມຍ່ອຍ',
+          intelTag: 'Crew Intel & Knowledge Hub',
+          intelTitle: 'ຄັງຂໍ້ມູນຕິດປີກ & ລາຍການກວດກຽມຕົວ',
+          intelSubtitle: 'ອ່ານລຳດັບຂັ້ນມື້ຄັດເລືອກ ມາດຕະຖານກຣູມມິ້ງ ການຕອບຄຳຖາມພາສາອັງກິດ ແລະ ທົ່ວໄປ ພາບລວມຊີວິດລູກເຮືອ ແລະ ກວດຄວາມພ້ອມກ່ອນມື້ລົງສະໜາມຈິງ',
+          tabTimeline: '1. Assessment Day Timeline',
+          tabGrooming: '2. Grooming & Skin/Hair Standards',
+          tabQa: '3. Aviation & General English Q&A',
+          tabDuty: '4. Flight Duty & Lifestyle Reality Check',
+          checklistEyebrow: 'Pre-Wing Readiness',
+          checklistTitle: 'ລາຍການກວດຄວາມພ້ອມກ່ອນມື້ສຳພາດ',
+          bookingTag: 'Booking & Boarding Pass',
+          bookingTitle: 'ຈອງຄິວໂຄ້ດຊິ່ງ & ຕິດຕໍ່ຮ່ວມງານ',
+          bookingSubtitle: 'ເລືອກໝວດບໍລິການ ວິຊາ ຫຼື ແພັກເກດ ວັນເວລາ ແລະ ຮັບບັດຢືນຢັນ Boarding Pass ໄດ້ທັນທີ',
+          labelCategory: 'ໝວດບໍລິການ / ການໂຄ້ດຊິ່ງ *',
+          optCatMindset: 'Mindset Coaching (ປັບມາຍເຊັດ & ຄວບຄຸມອາລົມ)',
+          optCatEnglish: 'English Coaching (ຕິວສອນພາສາອັງກິດ)',
+          optCatGeneral: 'General / Non-Aviation Coaching (ໂຄ້ດຊິ່ງສາຍງານທົ່ວໄປ)',
+          optCatCabin: 'Cabin Crew Coaching (ໂຄ້ດຊິ່ງພະນັກງານຕ້ອນຮັບເທິງເຮືອບິນ)',
+          optCatCollab: 'Brand / Content Collaboration (ຕິດຕໍ່ແບຣນ / ຄອນເທັນ)',
+          labelProgram: 'ໂປຣແກຣມ / ວິຊາ / ແພັກເກດທີ່ເລືອກ',
+          placeholderProgram: 'ກົດເລືອກຈາກລາຍການດ້ານເທິງ ຫຼື ພິມຊື່ໂປຣແກຣມ/ວິຊາ/ແພັກເກດທີ່ສົນໃຈ',
+          labelName: 'ຊື່ - ນາມສະກຸນ *',
+          placeholderName: 'ປ້ອນຊື່-ນາມສະກຸນຂອງທ່ານ',
+          labelContact: 'LINE ID / WhatsApp / ເບີໂທ / ອີເມວ *',
+          placeholderContact: 'ເຊັ່ນ @lineid, WhatsApp ຫຼື ເບີໂທລະສັບ',
+          labelDate: 'ວັນທີຕ້ອງການນັດໝາຍ *',
+          labelTime: 'ຊ່ວງເວລາທີ່ສະດວກ',
+          optTimeMorning: 'ຊ່ວງເຊົ້າ (10:00 - 12:00)',
+          optTimeAfternoon: 'ຊ່ວງບ່າຍ (13:00 - 16:00)',
+          optTimeEvening: 'ຊ່ວງແລງ (16:30 - 19:00)',
+          optTimeFlexible: 'ຍືດຫຍຸ່ນຕາມຕາຕະລາງໂຄ້ດ',
+          labelNote: 'ເປົ້າໝາຍ ຫຼື ລາຍລະອຽດເພີ່ມເຕີມ',
+          placeholderNote: 'ລະບຸເປົ້າໝາຍ ຫົວຂໍ້ທີ່ຢາກໃຫ້ໂຄ້ດຊ່ວຍ ຫຼື ລາຍລະອຽດການຮ່ວມງານ',
+          submitBookingBtn: 'ຢືນຢັນການຈອງຄິວ (Issue Boarding Pass)',
+          errName: 'ກະລຸນາປ້ອນຊື່ - ນາມສະກຸນກ່ອນຢືນຢັນການຈອງຄິວ.',
+          errContact: 'ກະລຸນາປ້ອນ LINE ID, WhatsApp, ເບີໂທ ຫຼື ອີເມວສຳລັບຕິດຕໍ່ກັບ.',
+          errDate: 'ກະລຸນາເລືອກວັນທີຕ້ອງການນັດໝາຍ.',
+          defaultProgramNote: 'ປຶກສາ / ໃຫ້ໂຄ້ດຊ່ວຍແນະນຳໂປຣແກຣມ',
+          bpLabelName: 'ຜູ້ຈອງຄິວ (Passenger)',
+          bpLabelContact: 'ຊ່ອງທາງຕິດຕໍ່ (Contact)',
+          bpLabelCategory: 'ໝວດບໍລິການ (Category)',
+          bpLabelProgram: 'ໂປຣແກຣມ / ວິຊາ / ແພັກເກດ (Selected Program)',
+          bpLabelDatetime: 'ວັນທີ & ຊ່ວງເວລາ (Date & Time)',
+          bpLabelNote: 'ໝາຍເຫດ (Notes)',
+          bpFooterNote: 'ທີມງານ Sky Smile Slay Studio ໄດ້ຮັບຂໍ້ມູນຮຽບຮ້ອຍແລ້ວ ແລະ ຈະຕິດຕໍ່ກັບເພື່ອຢືນຢັນລາຍລະອຽດ.',
+          bpNewBookingBtn: 'ຈອງຄິວເພີ່ມເຕີມ',
+          footerTagline: 'Mindset • English • General & Cabin Crew Coaching',
+          footerBook: 'ຈອງຄິວ',
+          modalCloseBtn: 'ປິດໜ້າຕ່າງ',
+          modalBookBtn: 'ເລືອກໂປຣແກຣມນີ້',
+          alacarte: [
+            {
+              order: 1,
+              name: 'เทคนิคแต่งหน้าสมัครแอร์ (Grooming & Makeup)',
+              duration: '1.5 ຊມ.',
+              price: '3,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ແຕ່ງໜ້າບໍ່ເປັນ ຫຼື ແຕ່ງແລ້ວໜ້າດຣັອບ ບໍ່ກົງສະເປັກສາຍການບິນຕາເວັນອອກກາງ ຢາກໄດ້ລຸກສວຍແພງ ຕິດທົນ ແລະ ຂັບອໍຣ່າຕັ້ງແຕ່ດ່ານທຳອິດ'
+            },
+            {
+              order: 2,
+              name: 'แนะนำตัวให้จับใจกรรมการ (Introduction)',
+              duration: '1.5 ຊມ.',
+              price: '4,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ເວົ້າແນະນຳຕົວແບບທ່ອງຈຳ ເບິ່ງເຄັ່ງຄຽດ ຫຼື ບໍ່ຮູ້ຈະນຳສະເໜີຈຸດເດັ່ນຕົວເອງແນວໃດໃຫ້ກຳມະການສົນໃຈ ແລະ ຈື່ໄດ້ພາຍໃນ 30 ວິນາທີທຳອິດ'
+            },
+            {
+              order: 3,
+              name: 'ปรับมายเซ็ต & จิตวิทยากรรมการ (Winning Mindset)',
+              duration: '1.5 ຊມ.',
+              price: '5,000 ບາດ',
+              suitableFor: 'ຄົນທີ່ເຄີຍຕົກສຳພາດຊ້ຳໆຈົນເສຍຄວາມໝັ້ນໃຈ ຫຼື ບໍ່ເຂົ້າໃຈວ່າກຳມະການກຳລັງຊອກຫາຄົນບຸກຄະລິກແບບໃດທີ່ຊ່ອນຢູ່ຫຼັງຄຳຖາມ'
+            },
+            {
+              order: 4,
+              name: 'เทคนิควางบุคลิก & จริตลูกเรือ (Posture & Presence)',
+              duration: '2 ຊມ.',
+              price: '5,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ຍ່າງຫຼັງກົ່ງ ຍິ້ມແຂງ ວາງມືບໍ່ຖືກ ຫຼື ເບິ່ງປະໝ່າເວລາຖືກຈ້ອງມອງ ຢາກຍົກລະດັບທ່ວງທ່າໃຫ້ນິ່ງ ສະຫງ່າ ແລະ ມີບຸກຄະລິກແບບລູກເຮືອມືອາຊີບ'
+            },
+            {
+              order: 5,
+              name: 'เรียนการตอบคำถามสัมภาษณ์ (Q&A Techniques)',
+              duration: '2 ຊມ.',
+              price: '6,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ຄິດຄຳຕອບບໍ່ທັນ ຕອບບໍ່ກົງປະເດັນ ຫຼື ເຈີຄຳຖາມວັດທັດສະນະຄະຕິແລ້ວໄປບໍ່ເປັນ ຢາກໄດ້ໂຄງສ້າງການຕອບທີ່ສະຫຼາດ ຈິງໃຈ ແລະ ມີໄຫວພິບ'
+            },
+            {
+              order: 6,
+              name: 'ตะลุยข้อสอบ & Role Play (Exam & Group Discussion)',
+              duration: '2 ຊມ.',
+              price: '6,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ກັງວົນຮອບ Group Discussion ຢ້ານຖືກໝູ່ແຍ່ງຊີນ ຫຼື ຢ້ານງຽບຈົນກຳມະການເບິ່ງບໍ່ເຫັນ ຢາກຮູ້ເຕັກນິກເປັນທີມເພລເຢີທີ່ໂດດເດັ່ນຢ່າງມີມາລະຍາດ'
+            },
+            {
+              order: 7,
+              name: 'จิตวิทยาผู้โดยสาร & การรับมือคนแต่ละรูปแบบ (Passenger Psychology & Service)',
+              duration: '2 ຊມ.',
+              price: '5,900 ບາດ',
+              suitableFor: 'ຄົນທີ່ບໍ່ມີພື້ນຖານງານບໍລິການ ຫຼື ຮັບມືກັບຄົນອາລົມຮ້ອນ/ຄົນເລື່ອງຫຼາຍບໍ່ເກັ່ງ ຢາກຮູ້ວິທີອ່ານໃຈຄົນ ແລະ ສື່ສານເຊີງບວກໃຫ້ຜ່ານສະດວກທັງຕອນສອບ ແລະ ເຮັດວຽກຈິງ'
+            },
+            {
+              order: 8,
+              name: 'ทำเรซูเม่ขั้นเทพ & คัดเลือกรูปติดปีก (Resume & Photo Masterclass)',
+              duration: '1.5 ຊມ.',
+              price: '3,900 ບາດ',
+              suitableFor: 'ຄົນທີ່ສົ່ງໃບສະໝັກໄປຈັກເທື່ອກໍງຽບຫາຍ ຢາກສ້າງເຣຊູເມ່ໃຫ້ຜ່ານລະບົບຄັດກອງ ແລະ ເລືອກຮູບຖ່າຍທີ່ດຶງສະເໜ່ອອກມາໃຫ້ກຳມະການກົດເອີ້ນສຳພາດຕັ້ງແຕ່ຮອບທຳອິດ'
+            },
+            {
+              order: 9,
+              name: 'Emotional Mastery & Winning Attitude',
+              duration: '2 ຊມ.',
+              price: '6,900 ບາດ',
+              suitableFor: 'ຄົນທີ່ຕື່ນເຕັ້ນງ່າຍ ກົດດັນຕົວເອງສູງ ເວລາເຈີກຳມະການໜ້ານິ່ງ ຫຼື ຖືກຈີ້ຄຳຖາມແລ້ວສະຕິຫຼຸດ ຢາກຝຶກຄວບຄຸມອາລົມໃຫ້ນິ່ງ ແລະ ປ່ຽນຄວາມກົດດັນໃຫ້ເປັນສະເໜ່'
+            },
+            {
+              order: 10,
+              name: 'จำลองสัมภาษณ์รอบไฟนอล & Feedback (Final Round Mock Interview)',
+              duration: '2 ຊມ.',
+              price: '6,500 ບາດ',
+              suitableFor: 'ຄົນທີ່ມີມື້ສຳພາດຈິງລໍຖ້າຢູ່ຕໍ່ໜ້າ ຢາກຊ້ອມລົງສະໜາມຈິງແບບ 100% ພ້ອມຮັບຄອມເມັນເຈາະເລິກລາຍຈຸດເພື່ອປິດຈຸດອ່ອນກ່ອນເຂົ້າຫ້ອງສຳພາດ'
+            }
+          ],
+          privatePackages: [
+            {
+              id: 'first-impression',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'First Impression',
+              meta: '4 ຊມ. • 11,900 ບາດ',
+              content: 'ແນະນຳຕົວປະທັບໃຈກຳມະການ + ເຕັກນິກແຕ່ງໜ້າສະໝັກແອ + ເຕັກນິກວາງບຸກຄະລິກ',
+              suitableFor: 'ມືໃໝ່ເລີ່ມຕົ້ນຈາກສູນ ຫຼື ຄົນທີ່ມັກຕົກຕັ້ງແຕ່ຮອບ Pre-screen / Arm Reach ຢາກສ້າງພາບລັກພາຍນອກ ແລະ ອໍຣ່າໃຫ້ກຳມະການສົນໃຈຕັ້ງແຕ່ກ້າວທຳອິດທີ່ຍ່າງເຂົ້າຫ້ອງ',
+              featured: false
+            },
+            {
+              id: 'final-call-pro',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'Final Call Pro',
+              meta: '6 ຊມ. • 15,900 ບາດ',
+              content: 'ຮຽນການຕອບຄຳຖາມ + ຝຶກຂໍ້ສອບ & Role Play + ປັບມາຍເຊັດ & ຈິດຕະວິທະຍາກຳມະການ',
+              suitableFor: 'ຄົນທີ່ບຸກຄະລິກກະພາບດີຢູ່ແລ້ວ ແຕ່ມັກໄປຕົກຮອບຕອບຄຳຖາມ ຮອບກຸ່ມ ຫຼື ຮອບໄຟນອລ ຢາກຕິດອາວຸດທາງຄວາມຄິດ ໄຫວພິບ ແລະ ການສື່ສານໃຫ້ຊະນະໃຈກຳມະການ',
+              featured: false
+            },
+            {
+              id: 'full-wings-vip',
+              tag: 'Private 1-on-1',
+              badge: 'Full Wings VIP',
+              title: 'Full Wings VIP',
+              meta: '12 ຊມ. • 26,900 ບາດ',
+              content: 'ຄົບທຸກທັກສະຫຼັກ + ຄາສຈິດຕະວິທະຍາຜູ້ໂດຍສານ + ຄາສເຮັດເຣຊູເມ່ & ຮູບຖ່າຍ + ຄາສ Emotional Mastery + Mock Interview ຮອບໄຟນອລ + ດູແລຜ່ານແຊັດສ່ວນຕົວຈົນເຖິງມື້ສຳພາດ',
+              suitableFor: 'ຄົນທີ່ຕັ້ງເປົ້າໝາຍຊັດເຈນວ່າປີນີ້ຕ້ອງຕິດປີກໃຫ້ໄດ້ ຢາກໃຫ້ໂຄ້ດປະກອບດູແລແບບໃກ້ຊິດທຸກຂັ້ນຕອນຕັ້ງແຕ່ເຮັດເຣຊູເມ່ຈົນເຖິງມື້ສຳພາດຮອບສຸດທ້າຍ',
+              featured: true
+            }
+          ],
+          intelTabs: {
+            timeline: {
+              heading: 'Assessment Day Timeline — ລຳດັບຂັ້ນມື້ຄັດເລືອກ',
+              intro: 'ວາງຈັງຫວະ ແລະ ກຽມຕົວໃຫ້ພ້ອມໃນແຕ່ລະດ່ານເພື່ອຫຼຸດຄວາມຕື່ນເຕັ້ນ ແລະ ສື່ສານໄດ້ຢ່າງໝັ້ນໃຈ',
+              cards: [
+                { title: '1. ເຊັກອິນ ກວດເອກະສານ & Arm Reach', body: 'ກຽມເຣຊູເມ່ ຮູບຖ່າຍ ແລະ ເອກະສານໃຫ້ຄົບ ຍິ້ມຮັບຕັ້ງແຕ່ກ້າວທຳອິດ ແລະ ທົດລອງເອື້ອມແຕະໄລຍະມາດຕະຖານດ້ວຍທ່ວງທ່າທີ່ສະຫງ່າງາມ' },
+                { title: '2. ແນະນຳຕົວ & ຄັດກອງບຸກຄະລິກກະພາບທຳອິດ', body: 'ສະຫຼຸບຕົວຕົນ ແລະ ຈຸດເດັ່ນໃຫ້ຊັດເຈນກະທັດຮັດ ໃຊ້ນ້ຳສຽງອົບອຸ່ນ ໝັ້ນໃຈ ແລະ ສະບຕາຢ່າງເປັນມິດ' },
+                { title: '3. Group Discussion, ຂໍ້ສອບ & Role Play', body: 'ມີສ່ວນຮ່ວມຢ່າງສ້າງສັນ ຟັງໝູ່ຮ່ວມທີມ ແລະ ແກ້ສະຖານະການຈຳລອງດ້ານການບໍລິການດ້ວຍເຫດຜົນ ແລະ ຄວາມສຸພາບ' },
+                { title: '4. Final Interview & ຂັ້ນຕອນຖັດໄປ', body: 'ຕອບຄຳຖາມທັດສະນະຄະຕິ ຄວາມຍືດຫຍຸ່ນ ແລະ ກຽມຄວາມພ້ອມດ້ານເອກະສານ/ສຸຂະພາບຕາມແນວທາງຂອງສາຍການບິນ' }
+              ]
+            },
+            grooming: {
+              heading: 'Grooming & Skin/Hair Standards — ມາດຕະຖານຄວາມຮຽບຮ້ອຍ & ການດູແລຜິວ/ຜົມ',
+              intro: 'ຄວາມສະອາດຕາ ຄວາມຊຸ່ມຊື່ນ ແລະ ຄວາມຮຽບຮ້ອຍຊ່ວຍໃຫ້ພາບລັກເບິ່ງສົດໃສ ແລະ ຕິດທົນຕະຫຼອດມື້',
+              cards: [
+                { title: 'ການດູແລຜິວ & ແຕ່ງໜ້າຕິດທົນ', body: 'ກຽມຜິວໃຫ້ຊຸ່ມຊື່ນກ່ອນແຕ່ງໜ້າ ໃຊ້ຮອງພື້ນ/ຄອນຊີເລີທີ່ກົມກືນ ແລະ ຕິດທົນ ປັດແກ້ມ ແລະ ເລືອກລິບສະຕິກທີ່ຂັບໃບໜ້າໃຫ້ເບິ່ງສົດໃສ' },
+                { title: 'ຊົງຜົມເກົ້າ & ການເກັບລາຍລະອຽດ', body: 'ເກົ້າຜົມ ຫຼື ມັດລວບໃຫ້ຮຽບຮ້ອຍ ເກັບປາຍຜົມ ແລະ ລູກຜົມດ້ວຍເຈວ/ສະເປ ແລະ ກິບສີກົມກືນກັບສີຜົມ' },
+                { title: 'ທ່ວງທ່າ ການຢືນ ການຍ່າງ & ຮອຍຍິ້ມ', body: 'ຢືນຫຼັງຊື່ ວາງບ່າຜ່ອນຄາຍ ຍ່າງໝັ້ນຄົງ ແລະ ຍິ້ມຢ່າງເປັນທຳມະຊາດເພື່ອສ້າງຄວາມຮູ້ສຶກອົບອຸ່ນ ແລະ ໜ້າເຊື່ອຖື' }
+              ]
+            },
+            qa: {
+              heading: 'Aviation & General English Q&A — ແນວທາງການຕອບຄຳຖາມສຳພາດ ແລະ ພາສາອັງກິດ',
+              intro: 'ຕອບຢ່າງມີໂຄງສ້າງ ຊັດເຈນ ແລະ ເຊື່ອມໂຍງກັບປະສົບການຈິງທັງໃນສາຍການບິນ ແລະ ສາຍງານທົ່ວໄປ',
+              cards: [
+                { title: 'Why This Role / Airline & Strengths', body: 'ເລົ່າແຮງຈູງໃຈ ແລະ ຈຸດແຂງ 1–2 ຂໍ້ ພ້ອມຍົກຕົວຢ່າງສັ້ນໆ ທີ່ສະທ້ອນຄວາມຕັ້ງໃຈຮຽນຮູ້ ແລະ ການເຮັດວຽກຮ່ວມກັບຜູ້ອື່ນ' },
+                { title: 'Handling Difficult Situations & Feedback', body: 'ສະແດງຄວາມນິ່ງ ຮັບຟັງຢ່າງຕັ້ງໃຈ ຍອມຮັບຂໍ້ຜິດພາດ ຫຼື ຄຳຕິຊົມດ້ວຍທັດສະນະຄະຕິເປີດກວ້າງ ແລະ ບອກວິທີແກ້ບັນຫາຢ່າງເປັນຂັ້ນຕອນ' },
+                { title: 'Natural English Delivery', body: 'ເນັ້ນຄວາມຊັດເຈນ ແລະ ນ້ຳສຽງທີ່ເປັນທຳມະຊາດຫຼາຍກວ່າເວົ້າໄວ ຫຼື ທ່ອງຈຳຄຳສັບຍາກຈົນຟັງເບິ່ງເຄັ່ງຄຽດ' }
+              ]
+            },
+            duty: {
+              heading: 'Flight Duty & Lifestyle Reality Check — ພາບລວມຊີວິດການເຮັດວຽກຈິງ',
+              intro: 'ເຂົ້າໃຈຈັງຫວະການເຮັດວຽກ ແລະ ດູແລຕົວເອງໃຫ້ສົມດຸນທັງເທິງຟ້າ ແລະ ການໃຊ້ຊີວິດປະຈຳວັນ',
+              cards: [
+                { title: 'ຕາຕະລາງບິນ & ການປັບເວລາ (Time Zones)', body: 'ການເຮັດວຽກມີທັງຖ້ຽວບິນເຊົ້າ ຖ້ຽວບິນດຶກ ແລະ ຖ້ຽວບິນຂ້າມເຂດເວລາ ຕ້ອງມີວິໄນໃນການວາງແຜນການນອນ ແລະ ພັກຜ່ອນ' },
+                { title: 'ອາກາດແຫ້ງ & ການດູແລສຸຂະພາບ', body: 'ເທິງເຮືອບິນ ແລະ ໃນຫ້ອງແอร์ອາກາດຂ້ອນຂ້າງແຫ້ງ ຄວນດື່ມນ້ຳ ບຳລຸງຜິວ/ຮິມຝີປາກ ແລະ ຢືດກ້າມຊີ້ນສະໝ່ຳສະເໝີ' },
+                { title: 'ຄວາມຍືດຫຍຸ່ນ & ການເຮັດວຽກເປັນທີມ', body: 'ເຮັດວຽກຮ່ວມກັບຜູ້ຄົນຫຼາກຫຼາຍວັດທະນະທຳ ໃຊ້ການສື່ສານທີ່ຊັດເຈນ ສຸພາບ ແລະ ຍຶດຄວາມປອດໄພເປັນຫົວໃຈສຳຄັນ' }
+              ]
+            }
+          },
+          checklistItems: [
+            'ກວດຄວາມຮຽບຮ້ອຍຂອງເຣຊູເມ່ ຮູບຖ່າຍ ແລະ ເອກະສານສຳຄັນໃຫ້ຄົບຖ້ວນ',
+            'ຊ້ອມແນະນຳຕົວ ແລະ ຄຳຕອບສຳຄັນທັງພາສາໄທ/ລາວ ແລະ ພາສາອັງກິດໃຫ້ກະທັດຮັດ ແລະ ເປັນທຳມະຊາດ',
+            'ທົດລອງແຕ່ງໜ້າຕິດທົນ ເກົ້າຜົມໃຫ້ຮຽບຮ້ອຍ ແລະ ກວດຄວາມສະບາຍຂອງຊຸດ ແລະ ເກີບ',
+            'ເຮັດ 60-Second Mindset Reset ແລະ ທົບທວນແນວທາງ Role Play / Group Discussion',
+            'ພັກຜ່ອນໃຫ້ພຽງພໍ ແລະ ວາງແຜນເວລາເດີນທາງເຜື່ອໄວ້ລ່ວງໜ້າກ່ອນເຖິງເວລານັດໝາຍ'
+          ]
+        },
+
+        en: {
+          htmlLang: 'en',
+          pageTitle: 'Sky Smile Slay Studio — Mindset, English, General & Cabin Crew Coaching',
+          brandSubtitle: 'Mindset • English • General & Cabin Crew Coaching',
+          navMindset: 'Mindset',
+          navEnglish: 'English Coaching',
+          navGeneral: 'General Coaching',
+          navCabinCrew: 'Cabin Crew',
+          navIntel: 'Crew Intel Hub',
+          navBookCta: 'Book Coaching',
+          mobileLangLabel: 'Select Language:',
+          mLinkMindset: 'Mindset & Emotional Mastery (60s Reset)',
+          mLinkEnglish: 'English Coaching (Conversation, Interview & Work)',
+          mLinkGeneral: 'General / Non-Aviation Coaching',
+          mLinkCabinCrew: 'Cabin Crew Coaching (A la Carte, 1-on-1 & Group)',
+          mLinkIntel: 'Crew Intel Hub & Pre-Wing Checklist',
+          mobileBookBtn: 'Book Your Coaching Session',
+          heroBadge: 'Mindset Coaching • English Coaching • General & Cabin Crew Studio',
+          heroSubtitle: 'Clarity, Voice & Presence for Every Goal',
+          heroDesc: 'A coaching studio grounded in mindset and emotional clarity, practical English coaching for everyday life, work, and interviews, plus general personal/career coaching and cabin crew preparation.',
+          heroPrimaryCta: 'Start Mindset Reset & Courses',
+          heroSecondaryCta: 'Book Coaching',
+          heroCardEyebrow: 'All-In Coaching Studio',
+          heroCardTitle: '4 Coaching Pathways',
+          heroCardPill: 'Mindset • EN • General • Crew',
+          heroBullet1: 'Mindset & Emotional Reset — Ease pressure, build steady confidence, and reframe challenges in 60 seconds',
+          heroBullet2: 'English Coaching — Speak naturally, ace interviews, present with clarity, and use English in real life',
+          heroBullet3: 'General & Cabin Crew Coaching — Build personal presence, public speaking, career transitions, and cabin crew wings prep',
+          pillar1Badge: 'Inner Strength',
+          pillar1Title: 'Mindset & Goal Clarity',
+          pillar1Desc: 'Organize your thoughts, calm self-pressure, and move forward steadily whether changing careers, interviewing, or resetting direction.',
+          pillar2Badge: 'Confident English',
+          pillar2Title: 'Practical English Coaching',
+          pillar2Desc: 'Practice natural conversation, interview answers, workplace presentations, and service communication for global roles or airlines.',
+          pillar3Badge: 'Poise & Craft',
+          pillar3Title: 'Presence, Portfolio & Wings Prep',
+          pillar3Desc: 'Elevate camera presence, speaking poise, personal direction, and structured cabin crew coaching across individual, 1-on-1, and small group tracks.',
+          mindsetTag: 'Mindset & Emotional Mastery',
+          mindsetTitle: 'Mindset & Emotional Mastery',
+          mindsetSubtitle: 'Build inner steadiness first so you can handle pressure, life or career shifts, and high-stakes moments with calm confidence.',
+          mindsetPillars: [
+            {
+              title: 'Self-Belief & Calm Under Pressure',
+              desc: 'Shift inner doubt into steady self-trust and stay grounded when facing pressure or high-stakes moments.'
+            },
+            {
+              title: 'Reframing Setbacks & Doubt',
+              desc: 'Treat rejections or tough outcomes as useful feedback rather than a verdict on your worth, keeping momentum alive.'
+            },
+            {
+              title: 'Clarity, Boundaries & Purpose',
+              desc: 'Prioritize what matters, protect your energy with healthy boundaries, and align next steps with your goals.'
+            }
+          ],
+          mindsetRateSummary: 'Mindset Coaching Rates (1-on-1): Single Session (1.5 ชม.) 4,500 บาท • 3-Session Bundle (4.5 ชม.) 11,900 บาท',
+          mindsetSessionOption: 'Mindset & Emotional Reset Session (1-on-1 • 1.5 ชม. — 4,500 บาท)',
+          mindsetBundleOption: 'Mindset Reset Bundle 3 Sessions (1-on-1 • 4.5 ชม. — 11,900 บาท)',
+          resetEyebrow: 'Interactive Tool',
+          resetTitle: '60-Second Mindset Reset',
+          resetDesc: 'Choose what you are experiencing right now to get an immediate perspective shift and pick a mindset coaching rate that fits.',
+          reframeTimerLabel: '60s Reframe',
+          reframeActionLabel: 'Immediate Next Step:',
+          mindsetBookBtn: 'Book Mindset Coaching',
+          mindsetTriggers: [
+            {
+              id: 'overwhelmed',
+              label: 'Overwhelmed & Overthinking',
+              badge: 'Overwhelmed / Overthinking',
+              headline: 'You do not have to solve everything in a single minute.',
+              body: 'Stress makes tasks look larger than they are. Separate what is within your control from what is not, then focus on one manageable step.',
+              action: 'Take three slow breaths (inhale 4s, hold 2s, exhale 6s) and write down the single most important thing to do today.'
+            },
+            {
+              id: 'rejection',
+              label: 'Discouraged After Rejection',
+              badge: 'After Rejection / Setback',
+              headline: 'One outcome does not define your value or potential.',
+              body: 'A no often reflects fit or timing rather than your worth. Every attempt gives you sharper insight and stronger readiness for the next opportunity.',
+              action: 'Note one takeaway and one adjustment, give yourself fair rest, and set your next step.'
+            },
+            {
+              id: 'stuck',
+              label: 'Unsure About Career or Life Shift',
+              badge: 'Career / Life Crossroads',
+              headline: 'Changing direction is growth, not starting from zero.',
+              body: 'Your communication skills, adaptability, and past experiences carry forward. You only need clarity for the next step—not the entire map at once.',
+              action: 'List three strengths you enjoy using and two skills or topics you want to explore this month.'
+            },
+            {
+              id: 'stage-fear',
+              label: 'Nervous Before Speaking or Interview',
+              badge: 'Before Speaking / Interview',
+              headline: 'Nerves simply mean you care about doing well.',
+              body: 'Instead of fighting nerves, channel them into clear preparation and sincerity. Listeners connect with authenticity and clarity rather than perfection.',
+              action: 'Relax your shoulders, plant your feet evenly, and rehearse your opening two sentences at a calm, steady pace.'
+            }
+          ],
+          englishTag: 'English Coaching Studio',
+          englishTitle: 'English Coaching for Life, Work & Interviews',
+          englishSubtitle: 'Build practical English for everyday conversation, interviews, presentations, and global workplace or airline communication.',
+          englishCourses: [
+            {
+              badge: 'English Coaching',
+              title: 'Conversational & Everyday English',
+              meta: '1.5 ชม. • 3,500 บาท • Practical Daily & Travel Conversation',
+              priceLabel: '3,500 บาท',
+              durationLabel: '1.5 ชม.',
+              content: 'Practice listening and speaking naturally in everyday scenarios, travel, living abroad, and international conversations without fear of minor grammar slips.',
+              suitableFor: 'Learners who understand English reasonably well but hesitate to speak, feel shy, or pause too long when replying.',
+              programLabel: 'English Coaching: Conversational & Everyday English (1.5 ชม. • 3,500 บาท)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'English Interview & Q&A Coaching',
+              meta: '2 ชม. • 5,500 บาท • Interview Answers, Attitude & Role Play',
+              priceLabel: '5,500 บาท',
+              durationLabel: '2 ชม.',
+              content: 'Structure clear, natural, and memorable English answers covering self-introductions, behavioral/attitude questions, problem-solving scenarios, and mock Q&A.',
+              suitableFor: 'Candidates preparing for international companies, global organizations, or airline interviews who want poised, articulate English responses.',
+              programLabel: 'English Coaching: English Interview & Q&A Coaching (2 ชม. • 5,500 บาท)'
+            },
+            {
+              badge: 'English Coaching',
+              title: 'Workplace, Presentation & Service English',
+              meta: '2 ชม. • 5,900 บาท • Presentations, Meetings, Emails & Service',
+              priceLabel: '5,900 บาท',
+              durationLabel: '2 ชม.',
+              content: 'Build confidence in English presentations, meetings, polite emails/messages, and warm customer or passenger service communication.',
+              suitableFor: 'Professionals, business owners, freelancers, or service-oriented roles using English at work.',
+              programLabel: 'English Coaching: Workplace, Presentation & Service English (2 ชม. • 5,900 บาท)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'General & Beyond-Aviation Coaching',
+          generalSubtitle: 'Designed for non-aviation goals—strengthening personal brand, camera & public speaking confidence, and career or life transitions.',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: '2 ชม. • 6,200 บาท • Identity, Camera Poise & On-Screen Voice',
+              priceLabel: '6,200 บาท',
+              durationLabel: '2 ชม.',
+              content: 'Shape an authentic visual and verbal presence on camera, refining posture, facial warmth, vocal pacing, and framing so you come across natural and credible.',
+              suitableFor: 'Creators, founders, specialists, or anyone starting on-camera content and building a personal brand.',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence (2 ชม. • 6,200 บาท)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: '2 ชม. • 5,800 บาท • Poise, Body Language & Speaking to Groups',
+              priceLabel: '5,800 บาท',
+              durationLabel: '2 ชม.',
+              content: 'Improve standing, walking, eye contact, and vocal projection while practicing structured speaking for meetings, pitches, and group settings.',
+              suitableFor: 'Anyone presenting ideas, speaking in front of groups, or wanting calmer everyday poise and presence.',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking (2 ชม. • 5,800 บาท)'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: '2 ชม. • 6,000 บาท • Career Pivots, Direction & Next Steps',
+              priceLabel: '6,000 บาท',
+              durationLabel: '2 ชม.',
+              content: 'Clarify your strengths, values, and priorities while building a practical plan for career changes, job applications, or life transitions.',
+              suitableFor: 'Individuals navigating a career pivot or life shift who want structured clarity and actionable next steps.',
+              programLabel: 'General Coaching: Career & Life Transition Coaching (2 ชม. • 6,000 บาท)'
+            }
+          ],
+          generalTag: 'General & Beyond-Aviation Coaching',
+          generalTitle: 'General & Beyond-Aviation Coaching',
+          generalSubtitle: 'Designed for non-aviation goals—strengthening personal brand, camera & public speaking confidence, and career or life transitions.',
+          generalCourses: [
+            {
+              badge: 'General Coaching',
+              title: 'Personal Brand & Camera Presence',
+              meta: 'Identity, Camera Poise & On-Screen Voice',
+              content: 'Shape an authentic visual and verbal presence on camera, refining posture, facial warmth, vocal pacing, and framing so you come across natural and credible.',
+              suitableFor: 'Creators, founders, specialists, or anyone starting on-camera content and building a personal brand.',
+              programLabel: 'General Coaching: Personal Brand & Camera Presence'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Confidence, Posture & Public Speaking',
+              meta: 'Poise, Body Language & Speaking to Groups',
+              content: 'Improve standing, walking, eye contact, and vocal projection while practicing structured speaking for meetings, pitches, and group settings.',
+              suitableFor: 'Anyone presenting ideas, speaking in front of groups, or wanting calmer everyday poise and presence.',
+              programLabel: 'General Coaching: Confidence, Posture & Public Speaking'
+            },
+            {
+              badge: 'General Coaching',
+              title: 'Career & Life Transition Coaching',
+              meta: 'Career Pivots, Direction & Next Steps',
+              content: 'Clarify your strengths, values, and priorities while building a practical plan for career changes, job applications, or life transitions.',
+              suitableFor: 'Individuals navigating a career pivot or life shift who want structured clarity and actionable next steps.',
+              programLabel: 'General Coaching: Career & Life Transition Coaching'
+            }
+          ],
+          part1Tag: 'Cabin Crew Coaching • Part 1: A la Carte Menu (10 Subjects)',
+          part1Title: '10 A la Carte Coaching Subjects',
+          part1Subtitle: 'Select individual cabin crew subjects tailored to your focus areas—grooming & makeup, introduction, mindset, posture, Q&A, exam & role play, passenger psychology, resume/photo, emotional mastery, and mock interview.',
+          viewCardsBtn: 'Cards View',
+          viewTableBtn: 'Table View',
+          tableCaption: '10 A la Carte Coaching Subjects Summary (#1–#10)',
+          thOrder: '#',
+          thName: 'Subject Name',
+          thDuration: 'Duration',
+          thPrice: 'Price',
+          thSuitable: 'Who It Is For',
+          thAction: 'Select',
+          suitablePrefix: 'Best for: ',
+          selectClassBtn: 'Select Subject',
+          selectClassShort: 'Select',
+          part2Tag: 'Cabin Crew Coaching • Part 2: Private 1-on-1 Coaching (3 Packages)',
+          part2Title: 'Private 1-on-1 Coaching Packages',
+          part2Subtitle: 'Personalized one-on-one coaching to refine your presence, strategy, and interview performance.',
+          contentLabel: 'Curriculum:',
+          suitableLabel: 'Best For:',
+          detailBtn: 'View Details',
+          selectPkgBtn: 'Select Package',
+          part3Tag: 'Cabin Crew Coaching • Part 3: Small Group Coaching',
+          part3Title: 'Small Group Coaching (3–4 Participants)',
+          part3Meta: '3–4 People • 10 Hrs • 13,900 บาท Per Person',
+          part3Content: 'Covers makeup, self-introduction, posture & presence, Q&A, passenger psychology, resume review, and Mock Interview.',
+          part3Suitable: 'Ideal for candidates seeking comprehensive coverage in a small group, realistic Group Discussion practice with peers, and shared learning on strengths and areas to grow.',
+          part3SelectBtn: 'Select Small Group',
+          intelTag: 'Crew Intel & Knowledge Hub',
+          intelTitle: 'Crew Intel Hub & Pre-Wing Checklist',
+          intelSubtitle: 'Review selection day stages, grooming & skin/hair standards, English & general Q&A approaches, cabin duty realities, and your pre-interview checklist.',
+          tabTimeline: '1. Assessment Day Timeline',
+          tabGrooming: '2. Grooming & Skin/Hair Standards',
+          tabQa: '3. Aviation & General English Q&A',
+          tabDuty: '4. Flight Duty & Lifestyle Reality Check',
+          checklistEyebrow: 'Pre-Wing Readiness',
+          checklistTitle: 'Pre-Interview Readiness Checklist',
+          bookingTag: 'Booking & Boarding Pass',
+          bookingTitle: 'Book Coaching & Collaboration',
+          bookingSubtitle: 'Choose your category, program or package, and preferred date/time to generate your Boarding Pass.',
+          labelCategory: 'Coaching / Service Category *',
+          optCatMindset: 'Mindset Coaching',
+          optCatEnglish: 'English Coaching',
+          optCatGeneral: 'General / Non-Aviation Coaching',
+          optCatCabin: 'Cabin Crew Coaching',
+          optCatCollab: 'Brand / Content Collaboration',
+          labelProgram: 'Selected Program / Subject / Package',
+          placeholderProgram: 'Select from a card/table above or enter your preferred program or package',
+          labelName: 'Full Name *',
+          placeholderName: 'Enter your full name',
+          labelContact: 'LINE ID / WhatsApp / Phone / Email *',
+          placeholderContact: 'e.g. @lineid, WhatsApp, phone, or email',
+          labelDate: 'Preferred Date *',
+          labelTime: 'Preferred Time Slot',
+          optTimeMorning: 'Morning (10:00 - 12:00)',
+          optTimeAfternoon: 'Afternoon (13:00 - 16:00)',
+          optTimeEvening: 'Evening (16:30 - 19:00)',
+          optTimeFlexible: 'Flexible with Coach Schedule',
+          labelNote: 'Goals or Additional Notes',
+          placeholderNote: 'Share your goals, focus areas, or collaboration details',
+          submitBookingBtn: 'Confirm Booking (Issue Boarding Pass)',
+          errName: 'Please enter your full name before confirming your booking.',
+          errContact: 'Please enter your LINE ID, WhatsApp, phone number, or email.',
+          errDate: 'Please select your preferred appointment date.',
+          defaultProgramNote: 'Consultation / Coach Program Recommendation',
+          bpLabelName: 'Passenger Name',
+          bpLabelContact: 'Contact Channel',
+          bpLabelCategory: 'Category',
+          bpLabelProgram: 'Selected Program / Package',
+          bpLabelDatetime: 'Date & Time Slot',
+          bpLabelNote: 'Notes',
+          bpFooterNote: 'Sky Smile Slay Studio has received your request and will contact you shortly to confirm details.',
+          bpNewBookingBtn: 'Book Another Session',
+          footerTagline: 'Mindset • English • General & Cabin Crew Coaching',
+          footerBook: 'Booking',
+          modalCloseBtn: 'Close',
+          modalBookBtn: 'Select This Program',
+          alacarte: [
+            {
+              order: 1,
+              name: 'เทคนิคแต่งหน้าสมัครแอร์ (Grooming & Makeup)',
+              duration: '1.5 ชม.',
+              price: '3,500 บาท',
+              suitableFor: 'Beginners in makeup or those whose look fades or misses Middle Eastern airline grooming expectations—wanting a polished, long-lasting, radiant look from stage one.'
+            },
+            {
+              order: 2,
+              name: 'แนะนำตัวให้จับใจกรรมการ (Introduction)',
+              duration: '1.5 ชม.',
+              price: '4,500 บาท',
+              suitableFor: 'Candidates who sound memorized or stiff, or are unsure how to highlight their strengths so assessors remember them within the first 30 seconds.'
+            },
+            {
+              order: 3,
+              name: 'ปรับมายเซ็ต & จิตวิทยากรรมการ (Winning Mindset)',
+              duration: '1.5 ชม.',
+              price: '5,000 บาท',
+              suitableFor: 'Candidates who have faced repeated rejections and lost confidence, or want to understand what assessors look for behind every question.'
+            },
+            {
+              order: 4,
+              name: 'เทคนิควางบุคลิก & จริตลูกเรือ (Posture & Presence)',
+              duration: '2 ชม.',
+              price: '5,500 บาท',
+              suitableFor: 'Those with slouching posture, tense smiles, awkward hand placement, or nervousness under observation—seeking calm, graceful, cabin-ready poise.'
+            },
+            {
+              order: 5,
+              name: 'เรียนการตอบคำถามสัมภาษณ์ (Q&A Techniques)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'Candidates who freeze on attitude questions, lose focus, or struggle for structure—building smart, sincere, and agile interview responses.'
+            },
+            {
+              order: 6,
+              name: 'ตะลุยข้อสอบ & Role Play (Exam & Group Discussion)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'Those anxious about Group Discussion—afraid of being talked over or staying too quiet—learning how to stand out respectfully as a strong team player.'
+            },
+            {
+              order: 7,
+              name: 'จิตวิทยาผู้โดยสาร & การรับมือคนแต่ละรูปแบบ (Passenger Psychology & Service)',
+              duration: '2 ชม.',
+              price: '5,900 บาท',
+              suitableFor: 'Candidates without service backgrounds or those who find upset or demanding passengers tough—learning positive communication for both interviews and flight duty.'
+            },
+            {
+              order: 8,
+              name: 'ทำเรซูเม่ขั้นเทพ & คัดเลือกรูปติดปีก (Resume & Photo Masterclass)',
+              duration: '1.5 ชม.',
+              price: '3,900 บาท',
+              suitableFor: 'Applicants whose submissions go unanswered—crafting a screening-ready resume and selecting photos that earn interview invitations from round one.'
+            },
+            {
+              order: 9,
+              name: 'Emotional Mastery & Winning Attitude',
+              duration: '2 ชม.',
+              price: '6,900 บาท',
+              suitableFor: 'Those prone to nerves or self-pressure when facing poker-faced assessors or tough follow-ups—training calm emotional control and turning pressure into charm.'
+            },
+            {
+              order: 10,
+              name: 'จำลองสัมภาษณ์รอบไฟนอล & Feedback (Final Round Mock Interview)',
+              duration: '2 ชม.',
+              price: '6,500 บาท',
+              suitableFor: 'Candidates with an upcoming interview who want full-intensity simulation plus detailed point-by-point feedback to close gaps before the real room.'
+            }
+          ],
+          privatePackages: [
+            {
+              id: 'first-impression',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'First Impression',
+              meta: '4 ชม. • 11,900 บาท',
+              content: 'แนะนำตัวจับใจกรรมการ + เทคนิคแต่งหน้าสมัครแอร์ + เทคนิควางบุคลิก',
+              suitableFor: 'Complete beginners or candidates often screened out at Pre-screen / Arm Reach who want to build external polish and first-step radiance.',
+              featured: false
+            },
+            {
+              id: 'final-call-pro',
+              tag: 'Private 1-on-1',
+              badge: '1-on-1 Coaching',
+              title: 'Final Call Pro',
+              meta: '6 ชม. • 15,900 บาท',
+              content: 'เรียนการตอบคำถาม + ตะลุยข้อสอบ & Role Play + ปรับมายเซ็ต & จิตวิทยากรรมการ',
+              suitableFor: 'Candidates who already have strong grooming/posture but get stuck in Q&A, group rounds, or finals—building sharp thinking, agility, and persuasive communication.',
+              featured: false
+            },
+            {
+              id: 'full-wings-vip',
+              tag: 'Private 1-on-1',
+              badge: 'Full Wings VIP',
+              title: 'Full Wings VIP',
+              meta: '12 ชม. • 26,900 บาท',
+              content: 'ครบทุกทักษะหลัก + คลาสจิตวิทยาผู้โดยสาร + คลาสทำเรซูเม่ & รูปถ่าย + คลาส Emotional Mastery + Mock Interview รอบไฟนอล + ดูแลผ่านแชทส่วนตัวจนถึงวันสัมภาษณ์',
+              suitableFor: 'Candidates focused on earning wings this year who want close, step-by-step coach guidance from resume prep to the final interview.',
+              featured: true
+            }
+          ],
+          intelTabs: {
+            timeline: {
+              heading: 'Assessment Day Timeline — Selection Day Stages',
+              intro: 'Know what to expect at each stage so you stay calm, present, and well paced.',
+              cards: [
+                { title: '1. Check-In, Document Check & Arm Reach', body: 'Have resume, photos, and required documents ready; smile from your first step and practice reaching standard height smoothly with poised posture.' },
+                { title: '2. Self-Introduction & First Impression Screen', body: 'Share your key strengths clearly within the time limit with a warm tone, steady confidence, and natural eye contact.' },
+                { title: '3. Group Discussion, Assessment & Role Play', body: 'Contribute constructively and courteously in group tasks, listen actively to teammates, and handle role-play scenarios calmly.' },
+                { title: '4. Final Interview & Next Steps', body: 'Answer attitude and adaptability questions thoughtfully, then prepare documents and medical checks per airline process.' }
+              ]
+            },
+            grooming: {
+              heading: 'Grooming & Skin/Hair Standards — Polished Presentation',
+              intro: 'Clean, hydrated, and neat grooming supports confidence throughout long assessment hours.',
+              cards: [
+                { title: 'Skin Prep & Long-Wear Makeup', body: 'Hydrate skin before makeup, use a smooth, crease-resistant base, and pick soft blush and flattering lip tones that stay fresh.' },
+                { title: 'Hair Styling & Neat Finish', body: 'Keep buns or pinned styles secure and smooth flyaways/baby hairs neatly using accessories matching your hair color.' },
+                { title: 'Posture, Walk, Stand & Smile', body: 'Stand tall with relaxed shoulders, walk steadily, and offer a genuine, calm smile.' }
+              ]
+            },
+            qa: {
+              heading: 'Aviation & General English Q&A — Structured Responses',
+              intro: 'Keep answers clear, structured, and grounded in genuine experience across aviation and general roles.',
+              cards: [
+                { title: 'Motivation & Key Strengths', body: 'Connect your motivation and one or two strengths with a concise example showing care, teamwork, and adaptability.' },
+                { title: 'Difficult Situations & Feedback', body: 'Stay composed, listen actively, acknowledge feedback or challenges openly, and outline practical next steps.' },
+                { title: 'Natural English Delivery', body: 'Prioritize clarity, warm tone, and natural pacing over rushing or sounding overly memorized.' }
+              ]
+            },
+            duty: {
+              heading: 'Flight Duty & Lifestyle Reality Check — Cabin Life',
+              intro: 'Plan ahead for changing schedules, dry air, and multicultural teamwork.',
+              cards: [
+                { title: 'Flight Rosters & Time Zones', body: 'Expect early mornings, night flights, and time-zone shifts requiring steady sleep habits and schedule awareness.' },
+                { title: 'Dry Cabin Air & Wellbeing', body: 'Cabin and air-conditioned spaces are dry—stay hydrated, moisturize skin and lips regularly, and stretch to recover.' },
+                { title: 'Teamwork & Adaptability', body: 'Work smoothly with diverse crews and passengers through clear, respectful communication and safety-first habits.' }
+              ]
+            }
+          },
+          checklistItems: [
+            'Double-check your resume, photos, and required documents before leaving',
+            'Rehearse your introduction and key answers in English and your preferred language so they sound natural',
+            'Test long-wear makeup, neat hair styling, and comfortable, poised shoes/attire',
+            'Do a 60-Second Mindset Reset and review Role Play / Group Discussion flow',
+            'Get good rest beforehand and leave early to arrive calm and on time'
+          ]
+        }
+      };
+
+      // Application State
+      let currentLang = 'th';
+      let currentViewMode = 'cards';
+      let currentIntelTab = 'timeline';
+      let currentMindsetTriggerId = 'overwhelmed';
+      let selectedMindsetRateMode = 'single';
+      let checkedSet = new Set();
+      let passCounter = 1;
+      let pendingModalSelection = null;
+
+      function getEl(id) {
+        return document.getElementById(id);
+      }
+
+      function t() {
+        return TRANSLATIONS[currentLang] || TRANSLATIONS.th;
+      }
+
+      function navigateToBooking(categoryKey, programLabel) {
+        const catSelect = getEl('booking-category');
+        const progInput = getEl('booking-program');
+        const noteInput = getEl('booking-note');
+        const bookingSection = getEl('booking-section');
+        const form = getEl('coaching-booking-form');
+        const boardingCard = getEl('boarding-pass-card');
+
+        if (boardingCard && form) {
+          boardingCard.classList.add('hidden');
+          form.classList.remove('hidden');
+        }
+        if (catSelect && categoryKey) {
+          catSelect.value = categoryKey;
+        }
+        if (progInput && programLabel) {
+          progInput.value = programLabel;
+        }
+        if (noteInput && programLabel && !noteInput.value.trim()) {
+          noteInput.value = programLabel;
+        }
+        if (bookingSection) {
+          bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      // Detail Modal
+      function openDetailModal(payload) {
+        const modal = getEl('detail-modal');
+        if (!modal) return;
+
+        getEl('modal-badge').textContent = payload.badge || '';
+        getEl('modal-title').textContent = payload.title || '';
+        getEl('modal-price-meta').textContent = payload.meta || '';
+        getEl('modal-content-label').textContent = t().contentLabel;
+        getEl('modal-content-text').textContent = payload.content || '';
+        getEl('modal-suitable-label').textContent = t().suitableLabel;
+        getEl('modal-suitable-text').textContent = payload.suitableFor || '';
+
+        pendingModalSelection = {
+          categoryKey: payload.categoryKey,
+          programLabel: payload.programLabel
+        };
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeDetailModal() {
+        const modal = getEl('detail-modal');
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        pendingModalSelection = null;
+      }
+
+      function initDetailModal() {
+        const closeBtn = getEl('modal-close-btn');
+        const cancelBtn = getEl('modal-cancel-btn');
+        const selectBtn = getEl('modal-select-btn');
+        const modal = getEl('detail-modal');
+
+        if (closeBtn) closeBtn.addEventListener('click', closeDetailModal);
+        if (cancelBtn) cancelBtn.addEventListener('click', closeDetailModal);
+
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeDetailModal();
+          });
+        }
+
+        if (selectBtn) {
+          selectBtn.addEventListener('click', function () {
+            if (!pendingModalSelection) return;
+            const chosen = pendingModalSelection;
+            closeDetailModal();
+            navigateToBooking(chosen.categoryKey, chosen.programLabel);
+          });
+        }
+      }
+
+      // Render Mindset Pillars & 60-Second Mindset Reset (Safe DOM Methods)
+      function renderMindsetSection() {
+        const langData = t();
+        const pillarsGrid = getEl('mindset-pillars-grid');
+        const triggersWrap = getEl('mindset-trigger-buttons');
+        if (!pillarsGrid || !triggersWrap) return;
+
+        pillarsGrid.textContent = '';
+        langData.mindsetPillars.forEach(function (mp, idx) {
+          const card = document.createElement('div');
+          card.className = 'bg-white/95 rounded-2xl p-6 border border-rosegold-light shadow-glass';
+
+          const numSpan = document.createElement('span');
+          numSpan.className = 'inline-block text-xs font-semibold px-3 py-1 rounded-full bg-skysoft-light text-rosegold-dark mb-3';
+          numSpan.textContent = '0' + (idx + 1);
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'text-base font-semibold text-charcoal mb-1.5';
+          titleEl.textContent = mp.title;
+
+          const descEl = document.createElement('p');
+          descEl.className = 'text-xs sm:text-sm text-taupe leading-relaxed';
+          descEl.textContent = mp.desc;
+
+          card.appendChild(numSpan);
+          card.appendChild(titleEl);
+          card.appendChild(descEl);
+          pillarsGrid.appendChild(card);
+        });
+
+        const rateBanner = document.createElement('div');
+        rateBanner.className = 'md:col-span-3 rounded-2xl px-5 py-4 bg-gradient-to-r from-skysoft-light/70 via-white to-rosegold-light/60 border border-rosegold-light text-xs sm:text-sm font-semibold text-charcoal flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2';
+        const rateText = document.createElement('span');
+        rateText.textContent = langData.mindsetRateSummary;
+        rateBanner.appendChild(rateText);
+        pillarsGrid.appendChild(rateBanner);
+
+        triggersWrap.textContent = '';
+        let activeTrigger = langData.mindsetTriggers[0];
+
+        langData.mindsetTriggers.forEach(function (tr) {
+          const isSelected = tr.id === currentMindsetTriggerId;
+          if (isSelected) activeTrigger = tr;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-sm transition-all'
+            : 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-pearl-soft hover:bg-rosegold-light/60 text-charcoal border border-rosegold-light transition-all';
+          btn.textContent = tr.label;
+
+          btn.addEventListener('click', function () {
+            currentMindsetTriggerId = tr.id;
+            renderMindsetSection();
+          });
+
+          triggersWrap.appendChild(btn);
+        });
+
+        const rateSelectorRow = document.createElement('div');
+        rateSelectorRow.className = 'w-full pt-2 flex flex-col gap-2';
+
+        const singleBtn = document.createElement('button');
+        singleBtn.type = 'button';
+        const isSingle = selectedMindsetRateMode === 'single';
+        singleBtn.setAttribute('aria-pressed', isSingle ? 'true' : 'false');
+        singleBtn.className = isSingle
+          ? 'w-full text-left px-4 py-2.5 rounded-2xl text-xs font-semibold bg-skysoft-light/85 text-charcoal border border-skysoft-deep transition-all'
+          : 'w-full text-left px-4 py-2.5 rounded-2xl text-xs font-medium bg-white text-taupe border border-rosegold-light/70 hover:border-rosegold transition-all';
+        singleBtn.textContent = langData.mindsetSessionOption;
+        singleBtn.addEventListener('click', function () {
+          selectedMindsetRateMode = 'single';
+          renderMindsetSection();
+        });
+
+        const bundleBtn = document.createElement('button');
+        bundleBtn.type = 'button';
+        const isBundle = selectedMindsetRateMode === 'bundle';
+        bundleBtn.setAttribute('aria-pressed', isBundle ? 'true' : 'false');
+        bundleBtn.className = isBundle
+          ? 'w-full text-left px-4 py-2.5 rounded-2xl text-xs font-semibold bg-rosegold-light/85 text-rosegold-dark border border-rosegold-dark transition-all'
+          : 'w-full text-left px-4 py-2.5 rounded-2xl text-xs font-medium bg-white text-taupe border border-rosegold-light/70 hover:border-rosegold transition-all';
+        bundleBtn.textContent = langData.mindsetBundleOption;
+        bundleBtn.addEventListener('click', function () {
+          selectedMindsetRateMode = 'bundle';
+          renderMindsetSection();
+        });
+
+        rateSelectorRow.appendChild(singleBtn);
+        rateSelectorRow.appendChild(bundleBtn);
+        triggersWrap.appendChild(rateSelectorRow);
+
+        if (activeTrigger) {
+          if (getEl('reframe-situation-badge')) getEl('reframe-situation-badge').textContent = activeTrigger.badge;
+          if (getEl('reframe-headline')) getEl('reframe-headline').textContent = activeTrigger.headline;
+          if (getEl('reframe-body')) getEl('reframe-body').textContent = activeTrigger.body;
+          if (getEl('reframe-action-text')) getEl('reframe-action-text').textContent = activeTrigger.action;
+        }
+      }
+
+      function initMindsetBookButton() {
+        const btn = getEl('mindset-book-btn');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          const langData = t();
+          const chosenRate = selectedMindsetRateMode === 'bundle'
+            ? langData.mindsetBundleOption
+            : langData.mindsetSessionOption;
+          const currentTr = langData.mindsetTriggers.find(function (item) {
+            return item.id === currentMindsetTriggerId;
+          }) || langData.mindsetTriggers[0];
+          const label = chosenRate + (currentTr ? ' • Focus: ' + currentTr.label : '');
+          navigateToBooking('mindset', label);
+        });
+      }
+
+      // Helper to render 3-column program cards (English & General Coaching)
+      function renderProgramCards(containerId, items, categoryKey) {
+        const langData = t();
+        const grid = getEl(containerId);
+        if (!grid) return;
+        grid.textContent = '';
+
+        items.forEach(function (item) {
+          const card = document.createElement('article');
+          card.className = 'bg-white/95 rounded-3xl p-6 sm:p-7 border border-rosegold-light shadow-glass flex flex-col justify-between';
+
+          const top = document.createElement('div');
+
+          const badgeEl = document.createElement('span');
+          badgeEl.className = 'inline-block text-xs font-semibold px-3 py-1 rounded-full bg-skysoft-light text-rosegold-dark mb-3';
+          badgeEl.textContent = item.badge;
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'font-editorial text-2xl font-bold text-charcoal leading-snug';
+          titleEl.textContent = item.title;
+
+          const metaEl = document.createElement('p');
+          metaEl.className = 'mt-1 text-xs sm:text-sm font-semibold text-rosegold-dark';
+          metaEl.textContent = item.meta;
+
+          const contentBox = document.createElement('div');
+          contentBox.className = 'mt-4 p-3.5 rounded-2xl bg-pearl-soft border border-rosegold-light/60 text-xs sm:text-sm';
+
+          const cLabel = document.createElement('p');
+          cLabel.className = 'font-semibold text-charcoal mb-1';
+          cLabel.textContent = langData.contentLabel;
+
+          const cText = document.createElement('p');
+          cText.className = 'text-taupe leading-relaxed';
+          cText.textContent = item.content;
+
+          contentBox.appendChild(cLabel);
+          contentBox.appendChild(cText);
+
+          const suitableBox = document.createElement('div');
+          suitableBox.className = 'mt-3 p-3.5 rounded-2xl bg-skysoft-light/50 border border-skysoft/70 text-xs sm:text-sm';
+
+          const sLabel = document.createElement('p');
+          sLabel.className = 'font-semibold text-charcoal mb-1';
+          sLabel.textContent = langData.suitableLabel;
+
+          const sText = document.createElement('p');
+          sText.className = 'text-taupe leading-relaxed';
+          sText.textContent = item.suitableFor;
+
+          suitableBox.appendChild(sLabel);
+          suitableBox.appendChild(sText);
+
+          top.appendChild(badgeEl);
+          top.appendChild(titleEl);
+          top.appendChild(metaEl);
+          top.appendChild(contentBox);
+          top.appendChild(suitableBox);
+
+          const actions = document.createElement('div');
+          actions.className = 'pt-5 flex flex-col sm:flex-row gap-2.5';
+
+          const detailBtn = document.createElement('button');
+          detailBtn.type = 'button';
+          detailBtn.className = 'flex-1 py-2.5 px-4 rounded-full bg-white hover:bg-pearl-soft text-charcoal border border-rosegold-light font-medium text-xs sm:text-sm transition-all';
+          detailBtn.textContent = langData.detailBtn;
+          detailBtn.addEventListener('click', function () {
+            openDetailModal({
+              badge: item.badge,
+              title: item.title,
+              meta: item.meta,
+              content: item.content,
+              suitableFor: item.suitableFor,
+              categoryKey: categoryKey,
+              programLabel: item.programLabel
+            });
+          });
+
+          const selectBtn = document.createElement('button');
+          selectBtn.type = 'button';
+          selectBtn.className = 'flex-1 py-2.5 px-4 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white font-medium text-xs sm:text-sm shadow-luxe hover:opacity-95 transition-all';
+          selectBtn.textContent = langData.selectPkgBtn;
+          selectBtn.addEventListener('click', function () {
+            navigateToBooking(categoryKey, item.programLabel);
+          });
+
+          actions.appendChild(detailBtn);
+          actions.appendChild(selectBtn);
+
+          card.appendChild(top);
+          card.appendChild(actions);
+          grid.appendChild(card);
+        });
+      }
+
+      // Render Cabin Crew Part 1: 10 A la Carte Subjects (Cards & Table)
+      function renderAlaCarte() {
+        const langData = t();
+        const cardsContainer = getEl('alacarte-cards-view');
+        const tableBody = getEl('alacarte-table-body');
+        if (!cardsContainer || !tableBody) return;
+
+        cardsContainer.textContent = '';
+        tableBody.textContent = '';
+
+        langData.alacarte.forEach(function (item) {
+          const fullCourseText = item.order + '. ' + item.name + ' (' + item.duration + ' • ' + item.price + ')';
+
+          // Card
+          const card = document.createElement('article');
+          card.className = 'bg-white/95 rounded-3xl p-6 border border-rosegold-light shadow-glass flex flex-col justify-between';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'flex items-start justify-between gap-3';
+
+          const titleWrap = document.createElement('div');
+          titleWrap.className = 'flex items-start gap-3';
+
+          const numBadge = document.createElement('span');
+          numBadge.className = 'w-9 h-9 rounded-2xl bg-skysoft-light text-rosegold-dark font-semibold text-sm flex items-center justify-center shrink-0';
+          numBadge.textContent = String(item.order);
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'text-base sm:text-lg font-semibold text-charcoal leading-snug';
+          titleEl.textContent = item.name;
+
+          titleWrap.appendChild(numBadge);
+          titleWrap.appendChild(titleEl);
+
+          const priceCol = document.createElement('div');
+          priceCol.className = 'text-right shrink-0';
+
+          const priceEl = document.createElement('p');
+          priceEl.className = 'font-semibold text-base sm:text-lg text-rosegold-dark whitespace-nowrap';
+          priceEl.textContent = item.price;
+
+          const durEl = document.createElement('p');
+          durEl.className = 'text-xs text-taupe whitespace-nowrap';
+          durEl.textContent = item.duration;
+
+          priceCol.appendChild(priceEl);
+          priceCol.appendChild(durEl);
+
+          topRow.appendChild(titleWrap);
+          topRow.appendChild(priceCol);
+
+          const suitableBox = document.createElement('div');
+          suitableBox.className = 'mt-4 p-4 rounded-2xl bg-pearl-soft border border-rosegold-light/60 text-xs sm:text-sm';
+
+          const prefixSpan = document.createElement('span');
+          prefixSpan.className = 'font-semibold text-charcoal';
+          prefixSpan.textContent = langData.suitablePrefix;
+
+          const descSpan = document.createElement('span');
+          descSpan.className = 'text-taupe leading-relaxed';
+          descSpan.textContent = item.suitableFor;
+
+          suitableBox.appendChild(prefixSpan);
+          suitableBox.appendChild(descSpan);
+
+          const btnRow = document.createElement('div');
+          btnRow.className = 'pt-5 flex items-center justify-end gap-2';
+
+          const detailBtn = document.createElement('button');
+          detailBtn.type = 'button';
+          detailBtn.className = 'px-4 py-2.5 rounded-full bg-white hover:bg-pearl-soft text-charcoal border border-rosegold-light font-medium text-xs sm:text-sm transition-colors';
+          detailBtn.textContent = langData.detailBtn;
+          detailBtn.addEventListener('click', function () {
+            openDetailModal({
+              badge: langData.part1Tag,
+              title: item.name,
+              meta: item.duration + ' • ' + item.price,
+              content: item.name + ' (' + item.duration + ' • ' + item.price + ')',
+              suitableFor: item.suitableFor,
+              categoryKey: 'cabin',
+              programLabel: fullCourseText
+            });
+          });
+
+          const selectBtn = document.createElement('button');
+          selectBtn.type = 'button';
+          selectBtn.className = 'px-5 py-2.5 rounded-full bg-rosegold-light/85 hover:bg-rosegold-dark text-rosegold-dark hover:text-white font-medium text-xs sm:text-sm transition-colors';
+          selectBtn.textContent = langData.selectClassBtn;
+          selectBtn.addEventListener('click', function () {
+            navigateToBooking('cabin', fullCourseText);
+          });
+
+          btnRow.appendChild(detailBtn);
+          btnRow.appendChild(selectBtn);
+
+          card.appendChild(topRow);
+          card.appendChild(suitableBox);
+          card.appendChild(btnRow);
+          cardsContainer.appendChild(card);
+
+          // Table Row
+          const tr = document.createElement('tr');
+          tr.className = 'hover:bg-pearl-soft/70 transition-colors';
+
+          const tdOrder = document.createElement('td');
+          tdOrder.className = 'py-4 px-4 text-center font-semibold text-rosegold-dark';
+          tdOrder.textContent = String(item.order);
+
+          const tdName = document.createElement('td');
+          tdName.className = 'py-4 px-4 font-semibold text-charcoal';
+          tdName.textContent = item.name;
+
+          const tdDur = document.createElement('td');
+          tdDur.className = 'py-4 px-4 text-charcoal whitespace-nowrap';
+          tdDur.textContent = item.duration;
+
+          const tdPrice = document.createElement('td');
+          tdPrice.className = 'py-4 px-4 font-semibold text-rosegold-dark whitespace-nowrap';
+          tdPrice.textContent = item.price;
+
+          const tdSuitable = document.createElement('td');
+          tdSuitable.className = 'py-4 px-4 text-taupe leading-relaxed';
+          tdSuitable.textContent = item.suitableFor;
+
+          const tdAction = document.createElement('td');
+          tdAction.className = 'py-4 px-4 text-right whitespace-nowrap';
+
+          const rowSelectBtn = document.createElement('button');
+          rowSelectBtn.type = 'button';
+          rowSelectBtn.className = 'px-4 py-2 rounded-full bg-rosegold-light/85 hover:bg-rosegold-dark text-rosegold-dark hover:text-white font-medium text-xs transition-colors';
+          rowSelectBtn.textContent = langData.selectClassShort;
+          rowSelectBtn.addEventListener('click', function () {
+            navigateToBooking('cabin', fullCourseText);
+          });
+
+          tdAction.appendChild(rowSelectBtn);
+
+          tr.appendChild(tdOrder);
+          tr.appendChild(tdName);
+          tr.appendChild(tdDur);
+          tr.appendChild(tdPrice);
+          tr.appendChild(tdSuitable);
+          tr.appendChild(tdAction);
+          tableBody.appendChild(tr);
+        });
+      }
+
+      // Render Cabin Crew Part 2: 3 Private 1-on-1 Packages
+      function renderPrivatePackages() {
+        const langData = t();
+        const grid = getEl('private-packages-grid');
+        if (!grid) return;
+        grid.textContent = '';
+
+        langData.privatePackages.forEach(function (pkg, idx) {
+          const fullLabel = (idx + 1) + '. ' + pkg.title + ' (' + pkg.meta + ')';
+
+          const article = document.createElement('article');
+          article.className = pkg.featured
+            ? 'bg-gradient-to-b from-white via-pearl to-rosegold-light/50 rounded-3xl p-7 border-2 border-rosegold shadow-luxe flex flex-col justify-between'
+            : 'bg-white/95 rounded-3xl p-7 border border-rosegold-light shadow-glass flex flex-col justify-between';
+
+          const topWrap = document.createElement('div');
+
+          const metaRow = document.createElement('div');
+          metaRow.className = 'flex items-center justify-between gap-2 mb-3';
+
+          const tagEl = document.createElement('span');
+          tagEl.className = pkg.featured
+            ? 'text-xs font-semibold px-3.5 py-1 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white shadow-sm'
+            : 'text-xs font-semibold px-3 py-1 rounded-full bg-skysoft-light text-charcoal';
+          tagEl.textContent = pkg.badge;
+
+          const idxSpan = document.createElement('span');
+          idxSpan.className = 'text-xs font-semibold text-taupe';
+          idxSpan.textContent = '0' + (idx + 1);
+
+          metaRow.appendChild(tagEl);
+          metaRow.appendChild(idxSpan);
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'font-editorial text-2xl font-bold text-charcoal leading-snug';
+          titleEl.textContent = (idx + 1) + ') ' + pkg.title;
+
+          const priceEl = document.createElement('p');
+          priceEl.className = 'mt-2 font-semibold text-xl text-rosegold-dark';
+          priceEl.textContent = pkg.meta;
+
+          const blocksWrap = document.createElement('div');
+          blocksWrap.className = 'mt-4 space-y-3 text-xs sm:text-sm';
+
+          const contentBox = document.createElement('div');
+          contentBox.className = pkg.featured
+            ? 'p-3.5 rounded-2xl bg-white/90 border border-rosegold-light'
+            : 'p-3.5 rounded-2xl bg-pearl-soft border border-rosegold-light/60';
+
+          const cLabel = document.createElement('p');
+          cLabel.className = 'font-semibold text-charcoal mb-1';
+          cLabel.textContent = langData.contentLabel;
+
+          const cBody = document.createElement('p');
+          cBody.className = 'text-taupe leading-relaxed';
+          cBody.textContent = pkg.content;
+
+          contentBox.appendChild(cLabel);
+          contentBox.appendChild(cBody);
+
+          const suitableBox = document.createElement('div');
+          suitableBox.className = 'p-3.5 rounded-2xl bg-skysoft-light/55 border border-skysoft/70';
+
+          const sLabel = document.createElement('p');
+          sLabel.className = 'font-semibold text-charcoal mb-1';
+          sLabel.textContent = langData.suitableLabel;
+
+          const sBody = document.createElement('p');
+          sBody.className = 'text-taupe leading-relaxed';
+          sBody.textContent = pkg.suitableFor;
+
+          suitableBox.appendChild(sLabel);
+          suitableBox.appendChild(sBody);
+
+          blocksWrap.appendChild(contentBox);
+          blocksWrap.appendChild(suitableBox);
+
+          topWrap.appendChild(metaRow);
+          topWrap.appendChild(titleEl);
+          topWrap.appendChild(priceEl);
+          topWrap.appendChild(blocksWrap);
+
+          const actionsWrap = document.createElement('div');
+          actionsWrap.className = 'pt-6 flex flex-col sm:flex-row gap-2.5';
+
+          const viewBtn = document.createElement('button');
+          viewBtn.type = 'button';
+          viewBtn.className = 'flex-1 py-3 px-4 rounded-full bg-white hover:bg-pearl-soft text-charcoal border border-rosegold-light font-medium text-xs sm:text-sm transition-all';
+          viewBtn.textContent = langData.detailBtn;
+          viewBtn.addEventListener('click', function () {
+            openDetailModal({
+              badge: pkg.badge,
+              title: pkg.title,
+              meta: pkg.meta,
+              content: pkg.content,
+              suitableFor: pkg.suitableFor,
+              categoryKey: 'cabin',
+              programLabel: fullLabel
+            });
+          });
+
+          const chooseBtn = document.createElement('button');
+          chooseBtn.type = 'button';
+          chooseBtn.className = pkg.featured
+            ? 'flex-1 py-3 px-4 rounded-full bg-charcoal hover:bg-rosegold-dark text-white font-medium text-xs sm:text-sm shadow-md transition-all'
+            : 'flex-1 py-3 px-4 rounded-full bg-gradient-to-r from-rosegold to-rosegold-dark text-white font-medium text-xs sm:text-sm shadow-luxe hover:opacity-95 transition-all';
+          chooseBtn.textContent = langData.selectPkgBtn;
+          chooseBtn.addEventListener('click', function () {
+            navigateToBooking('cabin', fullLabel);
+          });
+
+          actionsWrap.appendChild(viewBtn);
+          actionsWrap.appendChild(chooseBtn);
+
+          article.appendChild(topWrap);
+          article.appendChild(actionsWrap);
+          grid.appendChild(article);
+        });
+      }
+
+      // Bind Part 3 Small Group buttons
+      function initSmallGroupActions() {
+        const detailBtn = getEl('group-detail-btn');
+        const selectBtn = getEl('group-select-btn');
+
+        if (detailBtn) {
+          detailBtn.addEventListener('click', function () {
+            const langData = t();
+            const label = langData.part3Title + ' (' + langData.part3Meta + ')';
+            openDetailModal({
+              badge: langData.part3Tag,
+              title: langData.part3Title,
+              meta: langData.part3Meta,
+              content: langData.part3Content,
+              suitableFor: langData.part3Suitable,
+              categoryKey: 'cabin',
+              programLabel: label
+            });
+          });
+        }
+
+        if (selectBtn) {
+          selectBtn.addEventListener('click', function () {
+            const langData = t();
+            navigateToBooking('cabin', langData.part3Title + ' (' + langData.part3Meta + ')');
+          });
+        }
+      }
+
+      // Render Crew Intel Active Tab Panel
+      function renderIntelPanel() {
+        const langData = t();
+        const box = getEl('intel-panel-box');
+        const tabData = langData.intelTabs[currentIntelTab] || langData.intelTabs.timeline;
+        if (!box || !tabData) return;
+
+        box.textContent = '';
+
+        const headerDiv = document.createElement('div');
+        headerDiv.className = 'space-y-2 mb-5';
+
+        const h3 = document.createElement('h3');
+        h3.className = 'font-editorial text-2xl sm:text-3xl font-bold text-charcoal';
+        h3.textContent = tabData.heading;
+
+        const introP = document.createElement('p');
+        introP.className = 'text-xs sm:text-sm text-taupe';
+        introP.textContent = tabData.intro;
+
+        headerDiv.appendChild(h3);
+        headerDiv.appendChild(introP);
+
+        const cardsGrid = document.createElement('div');
+        cardsGrid.className = 'grid grid-cols-1 md:grid-cols-2 gap-4';
+
+        tabData.cards.forEach(function (c, idx) {
+          const itemCard = document.createElement('div');
+          itemCard.className = idx % 2 === 0
+            ? 'p-4 rounded-2xl bg-pearl-soft border border-rosegold-light/70'
+            : 'p-4 rounded-2xl bg-skysoft-light/55 border border-skysoft/70';
+
+          const cTitle = document.createElement('p');
+          cTitle.className = 'font-semibold text-rosegold-dark text-xs sm:text-sm mb-1';
+          cTitle.textContent = c.title;
+
+          const cBody = document.createElement('p');
+          cBody.className = 'text-taupe text-xs sm:text-sm leading-relaxed';
+          cBody.textContent = c.body;
+
+          itemCard.appendChild(cTitle);
+          itemCard.appendChild(cBody);
+          cardsGrid.appendChild(itemCard);
+        });
+
+        box.appendChild(headerDiv);
+        box.appendChild(cardsGrid);
+      }
+
+      function updateIntelTabStyles() {
+        const tabs = document.querySelectorAll('.intel-tab');
+        tabs.forEach(function (tab) {
+          const isActive = tab.getAttribute('data-tab') === currentIntelTab;
+          tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          tab.className = isActive
+            ? 'intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-md transition-all'
+            : 'intel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all';
+        });
+      }
+
+      function initIntelTabs() {
+        const tabs = document.querySelectorAll('.intel-tab');
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            currentIntelTab = tab.getAttribute('data-tab') || 'timeline';
+            updateIntelTabStyles();
+            renderIntelPanel();
+          });
+        });
+      }
+
+      // Render Pre-Wing Readiness Checklist
+      function renderChecklist() {
+        const langData = t();
+        const container = getEl('checklist-items');
+        const badge = getEl('checklist-progress-badge');
+        if (!container) return;
+
+        container.textContent = '';
+
+        langData.checklistItems.forEach(function (labelText, idx) {
+          const isChecked = checkedSet.has(idx);
+
+          const rowBtn = document.createElement('button');
+          rowBtn.type = 'button';
+          rowBtn.setAttribute('aria-pressed', isChecked ? 'true' : 'false');
+          rowBtn.className = isChecked
+            ? 'w-full text-left p-3.5 rounded-2xl bg-rosegold-light/45 border border-rosegold flex items-start gap-3 transition-all'
+            : 'w-full text-left p-3.5 rounded-2xl bg-pearl-soft hover:bg-skysoft-light/45 border border-rosegold-light/70 flex items-start gap-3 transition-all';
+
+          const checkBox = document.createElement('span');
+          checkBox.className = isChecked
+            ? 'w-5 h-5 rounded-md bg-rosegold-dark text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5'
+            : 'w-5 h-5 rounded-md bg-white border border-rosegold text-transparent text-xs font-bold flex items-center justify-center shrink-0 mt-0.5';
+          checkBox.textContent = '✓';
+
+          const textSpan = document.createElement('span');
+          textSpan.className = isChecked
+            ? 'text-xs sm:text-sm text-charcoal font-medium leading-relaxed line-through decoration-rosegold-dark/60'
+            : 'text-xs sm:text-sm text-charcoal leading-relaxed';
+          textSpan.textContent = labelText;
+
+          rowBtn.appendChild(checkBox);
+          rowBtn.appendChild(textSpan);
+
+          rowBtn.addEventListener('click', function () {
+            if (checkedSet.has(idx)) {
+              checkedSet.delete(idx);
+            } else {
+              checkedSet.add(idx);
+            }
+            renderChecklist();
+          });
+
+          container.appendChild(rowBtn);
+        });
+
+        if (badge) {
+          badge.textContent = checkedSet.size + ' / ' + langData.checklistItems.length + ' Ready';
+        }
+      }
+
+      // Cards vs Table View Toggle
+      function applyViewMode() {
+        const cardsBtn = getEl('btn-view-cards');
+        const tableBtn = getEl('btn-view-table');
+        const cardsView = getEl('alacarte-cards-view');
+        const tableView = getEl('alacarte-table-view');
+        if (!cardsBtn || !tableBtn || !cardsView || !tableView) return;
+
+        const isCards = currentViewMode === 'cards';
+        cardsView.classList.toggle('hidden', !isCards);
+        tableView.classList.toggle('hidden', isCards);
+        cardsBtn.setAttribute('aria-pressed', isCards ? 'true' : 'false');
+        tableBtn.setAttribute('aria-pressed', !isCards ? 'true' : 'false');
+
+        cardsBtn.className = isCards
+          ? 'px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-md transition-all'
+          : 'px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all';
+
+        tableBtn.className = !isCards
+          ? 'px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-rosegold-dark text-white shadow-md transition-all'
+          : 'px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-charcoal border border-rosegold-light hover:border-rosegold transition-all';
+      }
+
+      function initViewToggle() {
+        const cardsBtn = getEl('btn-view-cards');
+        const tableBtn = getEl('btn-view-table');
+        if (cardsBtn) {
+          cardsBtn.addEventListener('click', function () {
+            currentViewMode = 'cards';
+            applyViewMode();
+          });
+        }
+        if (tableBtn) {
+          tableBtn.addEventListener('click', function () {
+            currentViewMode = 'table';
+            applyViewMode();
+          });
+        }
+      }
+
+      // Apply Language Across Static & Dynamic Sections
+      function applyLanguage(lang) {
+        currentLang = TRANSLATIONS[lang] ? lang : 'th';
+        const dict = t();
+
+        document.documentElement.setAttribute('lang', dict.htmlLang);
+        document.title = dict.pageTitle;
+
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          const isSelected = btn.getAttribute('data-lang') === currentLang;
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'lang-btn px-3 py-1 rounded-full text-xs font-semibold bg-rosegold-dark text-white shadow-sm transition-all'
+            : 'lang-btn px-3 py-1 rounded-full text-xs font-semibold text-charcoal hover:bg-rosegold-light/60 transition-all';
+        });
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (key && Object.prototype.hasOwnProperty.call(dict, key)) {
+            el.textContent = dict[key];
+          }
+        });
+
+        // Update category & time select options
+        if (getEl('opt-cat-mindset')) getEl('opt-cat-mindset').textContent = dict.optCatMindset;
+        if (getEl('opt-cat-english')) getEl('opt-cat-english').textContent = dict.optCatEnglish;
+        if (getEl('opt-cat-general')) getEl('opt-cat-general').textContent = dict.optCatGeneral;
+        if (getEl('opt-cat-cabin')) getEl('opt-cat-cabin').textContent = dict.optCatCabin;
+        if (getEl('opt-cat-collab')) getEl('opt-cat-collab').textContent = dict.optCatCollab;
+
+        if (getEl('opt-time-morning')) getEl('opt-time-morning').textContent = dict.optTimeMorning;
+        if (getEl('opt-time-afternoon')) getEl('opt-time-afternoon').textContent = dict.optTimeAfternoon;
+        if (getEl('opt-time-evening')) getEl('opt-time-evening').textContent = dict.optTimeEvening;
+        if (getEl('opt-time-flexible')) getEl('opt-time-flexible').textContent = dict.optTimeFlexible;
+
+        if (getEl('booking-program')) getEl('booking-program').setAttribute('placeholder', dict.placeholderProgram);
+        if (getEl('booking-name')) getEl('booking-name').setAttribute('placeholder', dict.placeholderName);
+        if (getEl('booking-contact')) getEl('booking-contact').setAttribute('placeholder', dict.placeholderContact);
+        if (getEl('booking-note')) getEl('booking-note').setAttribute('placeholder', dict.placeholderNote);
+
+        renderMindsetSection();
+        renderProgramCards('english-courses-grid', dict.englishCourses, 'english');
+        renderProgramCards('general-courses-grid', dict.generalCourses, 'general');
+        renderAlaCarte();
+        applyViewMode();
+        renderPrivatePackages();
+        updateIntelTabStyles();
+        renderIntelPanel();
+        renderChecklist();
+      }
+
+      function initLanguageSwitcher() {
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const chosenLang = btn.getAttribute('data-lang') || 'th';
+            applyLanguage(chosenLang);
+          });
+        });
+      }
+
+      // Mobile Drawer
+      function initMobileMenu() {
+        const toggleBtn = getEl('mobile-menu-toggle');
+        const drawer = getEl('mobile-nav-drawer');
+        const iconOpen = getEl('menu-icon-open');
+        const iconClose = getEl('menu-icon-close');
+        const navLinks = document.querySelectorAll('.mobile-nav-link');
+        if (!toggleBtn || !drawer) return;
+
+        function setOpen(open) {
+          toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          drawer.classList.toggle('hidden', !open);
+          if (iconOpen) iconOpen.classList.toggle('hidden', open);
+          if (iconClose) iconClose.classList.toggle('hidden', open);
+        }
+
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = toggleBtn.getAttribute('aria-expanded') === 'true';
+          setOpen(!isOpen);
+        });
+
+        navLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            setOpen(false);
+          });
+        });
+      }
+
+      // Booking Form & Boarding Pass Confirmed
+      function initBookingForm() {
+        const form = getEl('coaching-booking-form');
+        const feedback = getEl('booking-feedback');
+        const boardingCard = getEl('boarding-pass-card');
+        const newBookingBtn = getEl('bp-new-booking-btn');
+        const dateInput = getEl('booking-date');
+        if (!form) return;
+
+        if (dateInput) {
+          const now = new Date();
+          const yyyy = String(now.getFullYear());
+          const mm = String(now.getMonth() + 1).padStart(2, '0');
+          const dd = String(now.getDate()).padStart(2, '0');
+          dateInput.setAttribute('min', yyyy + '-' + mm + '-' + dd);
+        }
+
+        function showFeedback(msg) {
+          if (!feedback) return;
+          feedback.textContent = msg;
+          feedback.classList.remove('hidden');
+        }
+
+        function hideFeedback() {
+          if (!feedback) return;
+          feedback.textContent = '';
+          feedback.classList.add('hidden');
+        }
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          hideFeedback();
+
+          const dict = t();
+          const catSelect = getEl('booking-category');
+          const selectedCatText = catSelect && catSelect.selectedOptions && catSelect.selectedOptions[0]
+            ? catSelect.selectedOptions[0].textContent
+            : '';
+
+          const progVal = (getEl('booking-program') && getEl('booking-program').value || '').trim();
+          const nameVal = (getEl('booking-name') && getEl('booking-name').value || '').trim();
+          const contactVal = (getEl('booking-contact') && getEl('booking-contact').value || '').trim();
+          const dateVal = (getEl('booking-date') && getEl('booking-date').value || '').trim();
+          const timeSelect = getEl('booking-time');
+          const timeVal = timeSelect && timeSelect.selectedOptions && timeSelect.selectedOptions[0]
+            ? timeSelect.selectedOptions[0].textContent
+            : '';
+          const noteVal = (getEl('booking-note') && getEl('booking-note').value || '').trim();
+
+          if (!nameVal) {
+            showFeedback(dict.errName);
+            return;
+          }
+          if (!contactVal) {
+            showFeedback(dict.errContact);
+            return;
+          }
+          if (!dateVal) {
+            showFeedback(dict.errDate);
+            return;
+          }
+
+          const code = 'PASS #SSS-' + String(passCounter).padStart(3, '0');
+          passCounter += 1;
+
+          if (getEl('bp-code')) getEl('bp-code').textContent = code;
+          if (getEl('bp-name')) getEl('bp-name').textContent = nameVal;
+          if (getEl('bp-contact')) getEl('bp-contact').textContent = contactVal;
+          if (getEl('bp-category')) getEl('bp-category').textContent = selectedCatText;
+          if (getEl('bp-program')) getEl('bp-program').textContent = progVal || dict.defaultProgramNote;
+          if (getEl('bp-datetime')) getEl('bp-datetime').textContent = dateVal + ' (' + timeVal + ')';
+          if (getEl('bp-note')) getEl('bp-note').textContent = noteVal || '-';
+
+          form.classList.add('hidden');
+          if (boardingCard) {
+            boardingCard.classList.remove('hidden');
+            boardingCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+
+        if (newBookingBtn) {
+          newBookingBtn.addEventListener('click', function () {
+            form.reset();
+            hideFeedback();
+            if (boardingCard) boardingCard.classList.add('hidden');
+            form.classList.remove('hidden');
+          });
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        initLanguageSwitcher();
+        initViewToggle();
+        initSmallGroupActions();
+        initIntelTabs();
+        initMindsetBookButton();
+        initDetailModal();
+        initMobileMenu();
+        initBookingForm();
+        applyLanguage('th');
+      });
+    })();
+  </script>
+</body>
+</html>
